@@ -1,0 +1,493 @@
+{
+    "language" : "1",
+    "footerMenu" : [
+        {
+            "status" : "1",
+            "information_id" : "4",
+            "title" : "About Us",
+            "sort_order" : "1"
+        },
+        {
+            "status" : "1",
+            "information_id" : "6",
+            "title" : "Delivery Information",
+            "sort_order" : "2"
+        },
+        {
+            "status" : "1",
+            "information_id" : "3",
+            "title" : "Privacy Policy",
+            "sort_order" : "3"
+        },
+        {
+            "status" : "1",
+            "information_id" : "5",
+            "title" : "Terms & Conditions",
+            "sort_order" : "4"
+        }
+    ],
+    "cart" : 0,
+    "best_product" : [
+        {
+            "quantity" : "9896659",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/phone\/iPad-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$499.00",
+            "dominant_color" : "#a67964",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$499.00",
+            "reviews" : "text_reviews",
+            "product_id" : "102",
+            "name" : "APPLE IPAD AIR"
+        },
+        {
+            "quantity" : "9898760",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/phone\/htc-one-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$190.00",
+            "dominant_color" : "#c8c4bd",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$190.00",
+            "reviews" : "text_reviews",
+            "product_id" : "101",
+            "name" : "HTC ONE M7 LTE (SILVER - DARK)"
+        },
+        {
+            "quantity" : "9811",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/musical%20instruments\/saxophone-1-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$150.00",
+            "dominant_color" : "#2b261d",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$150.00",
+            "reviews" : "text_reviews",
+            "product_id" : "121",
+            "name" : "SELMER PRELUDE AS700DIR ALTO SAXOPHONE"
+        },
+        {
+            "quantity" : "998",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/home%20entertainment\/projector\/projector-8-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "$100.00",
+            "tax" : "$100.00",
+            "dominant_color" : "#1e1e1b",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 100,
+            "price" : "$150.00",
+            "reviews" : "text_reviews",
+            "product_id" : "140",
+            "name" : " Egate S513 LED Projector"
+        }
+    ],
+    "languages" : {
+        "code" : "en-gb",
+        "text_language" : "Language",
+        "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/catalog\/language\/en-gb\/en-gb.png",
+        "languages" : [
+            {
+                "name" : "English",
+                "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/catalog\/language\/en-gb\/en-gb.png",
+                "code" : "en-gb"
+            },
+            {
+                "name" : "عربي",
+                "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/catalog\/language\/ar\/ar.png",
+                "code" : "ar"
+            }
+        ]
+    },
+    "featured_product" : [
+        {
+            "description" : "The AS700 alto saxophone key design allows for correct and comfortable hand position. The yellow brass body includes ribbed construction and a detachable reinforced body-to-bow connection for added strength and durability. Prelude bore design enhances projection.AS700DIR Features:Left-hand table key rocker mechanism with articulated C# adjusting screwHigh F# keyMolded mouthpiece with cap and ligatureEngraved bellNeck strapDark lacquer body and keysCork greaseAdjustable metal with right-hand thumb rest#2 1\/2 Reed..",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/musical%20instruments\/saxophone-1-187x187.png",
+            "quantity" : "9811",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$150.00",
+            "dominant_color" : "#2b261d",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$150.00",
+            "product_id" : "121",
+            "name" : "SELMER PRELUDE AS700DIR ALTO SAXOPHONE"
+        },
+        {
+            "description" : "Mcool&nbsp;BSHS740TBK Earphones (Black).Mcool&nbsp;makes some lovely headphones and their professional range is much loved amongst audiophiles and professional musicians. It provides a 10-foot cord which is useful for watching TV. A cable winder is included which can be used to shorten the length for portability. There are notches cut into either side of the cable winder. One needs to position the cord sideways and slip it into the notch to fix it properly...",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/ACCESSORY\/headphones-x1-187x187.jpg",
+            "quantity" : "99888940",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$19.00",
+            "dominant_color" : "#b8b5b8",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$19.00",
+            "product_id" : "106",
+            "name" : "MCOOL HEAD PHONE (BLACK)"
+        },
+        {
+            "description" : "iPhone 5 + Apple iPad Mini 2 Tablet (7.9 inches, 16 GB, Wi-Fi Only), White.The Apple phone in question runs on the iOS 7 operating system, which is so far the most advanced OS offered by Apple. It makes the smartphone very versatile as you can comfortably navigate between applications and download innumerable apps from the Apple App Store. It is designed to go perfectly with the A7 chipset, the new and improved iSight camera as well as the Touch ID fingerprint sensor. It brings an intuitive and user-friendly interface and can be updated to the later versions as soon as they are out. - 8MP primary camera with true tone flash, autofocus, geo-tagging, face detection burst mode, 1.2MP front facing camera with HD video recording and backside illumination sensor - 4-inch multi-touch retina display with 1136 x 640 pixels resolution - iOS 7 operating system - Rechargeable battery providing talk-time up to 10 hours on 3G network and standby time up to 250 hours - 1-year manufacturer warranty for device and in-box accessories including batteries from the date of purchase. Extremely stylish and powerful, the Apple iPad Mini 16GB tablet dipped in the shade of silver flaunts an elegant and sleek exterior. It measures merely 0.29 inches in thickness and shows off a 7.9-inch LED-backlit multi-touch display deployed with the IPS technology for a wide viewing angle. The Apple iPad Mini with Retina display can deliver clear and vibrant visuals in a resolution of 2048 x 1536 pixels and its screen features an oleophobic coating that resists fingerprints. This device is pretty light in weight as it tips the scales at 331g...",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/phone\/ipad-iphone-187x187.jpg",
+            "quantity" : "9898957",
+            "rating" : 5,
+            "formatted_special" : "",
+            "tax" : "$545.00",
+            "dominant_color" : "#ae9287",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$545.00",
+            "product_id" : "104",
+            "name" : "IPHONE5 + IPAD MINI 2"
+        },
+        {
+            "description" : "&nbsp; &nbsp; Features :-* &nbsp;170 degree Viewing Angle* &nbsp;16 W Speaker Output* &nbsp;60 Hz Refresh Rate..",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/home%20entertainment\/television\/tv-3-187x187.png",
+            "quantity" : "9975",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$100.00",
+            "dominant_color" : "#383b33",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$100.00",
+            "product_id" : "131",
+            "name" : "Onida 105.66cm (42) Full HD Smart LED TV  (42FIE, 3 x HDMI, 3 x USB)"
+        }
+    ],
+    "banners" : [
+        {
+            "dominant_color" : "#bac4c5",
+            "title" : "Mobiles",
+            "type" : "category",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/Phones-375x187.png",
+            "link" : "68"
+        },
+        {
+            "dominant_color" : "#999d99",
+            "title" : "Accessories",
+            "type" : "category",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/Music-Player-375x187.png",
+            "link" : "62"
+        },
+        {
+            "dominant_color" : "#776a54",
+            "title" : "Clothes ",
+            "type" : "category",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/Garments-375x187.jpg",
+            "link" : "60"
+        },
+        {
+            "dominant_color" : "#2e2c2d",
+            "title" : "Game",
+            "type" : "category",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/Games-375x187.png",
+            "link" : "75"
+        }
+    ],
+    "latest_product" : [
+        {
+            "quantity" : "1000",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/AR%20Product\/vasekoonam-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$300.00",
+            "dominant_color" : "#e1e0e0",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$300.00",
+            "reviews" : "text_reviews",
+            "product_id" : "186",
+            "name" : "Vase Koonam"
+        },
+        {
+            "quantity" : "1000",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/AR%20Product\/Dinning-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$250.00",
+            "dominant_color" : "#e1c6b6",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$250.00",
+            "reviews" : "text_reviews",
+            "product_id" : "185",
+            "name" : "Dinning Table"
+        },
+        {
+            "quantity" : "1000",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/AR%20Product\/tabledama-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$100.00",
+            "dominant_color" : "#c6b0a6",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$122.00",
+            "reviews" : "text_reviews",
+            "product_id" : "184",
+            "name" : "Table Dama "
+        },
+        {
+            "quantity" : "1000",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/AR%20Product\/stool1-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$300.00",
+            "dominant_color" : "#d2cdc9",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$300.00",
+            "reviews" : "text_reviews",
+            "product_id" : "183",
+            "name" : "Stool"
+        }
+    ],
+    "carousel" : [
+        {
+            "dominant_color" : "#1e5873",
+            "title" : "Hewlett-Packard",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/demo\/hp-xxl-125x125.png",
+            "link" : "7"
+        },
+        {
+            "dominant_color" : "#070c04",
+            "title" : "HTC",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/htc-125x125.png",
+            "link" : "5"
+        },
+        {
+            "dominant_color" : "#e3e6eb",
+            "title" : "Apple",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/demo\/apple_logo-125x125.jpg",
+            "link" : "8"
+        },
+        {
+            "dominant_color" : "#f4bc91",
+            "title" : "Palm",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/demo\/palm_logo-125x125.jpg",
+            "link" : "6"
+        }
+    ],
+    "error" : 0,
+    "home_sequence" : [
+        "banner",
+        "category",
+        "popular",
+        "best",
+        "featured",
+        "latest",
+        "carousel",
+        "recently"
+    ],
+    "currencies" : {
+        "currencies" : [
+            {
+                "title" : "€ Euro",
+                "code" : "EUR"
+            },
+            {
+                "title" : "£ Pound Sterling",
+                "code" : "GBP"
+            },
+            {
+                "title" : "$ US Dollar",
+                "code" : "USD"
+            }
+        ],
+        "text_currency" : "<b>$<\/b> Currency",
+        "code" : "USD"
+    },
+    "partner" : 0,
+    "popular_product" : [
+        {
+            "quantity" : "9995",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/demo\/apple_cinema_30-375x375.jpg",
+            "rating" : 5,
+            "formatted_special" : "$110.00",
+            "tax" : "$90.00",
+            "dominant_color" : "#6090b7",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 90,
+            "price" : "$122.00",
+            "reviews" : "text_reviews",
+            "product_id" : "42",
+            "name" : "Apple Cinema 30\""
+        },
+        {
+            "quantity" : "9997",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/demo\/canon_eos_5d_1-375x375.jpg",
+            "rating" : 3,
+            "formatted_special" : "$98.00",
+            "tax" : "$80.00",
+            "dominant_color" : "#605e63",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 80,
+            "price" : "$122.00",
+            "reviews" : "text_reviews",
+            "product_id" : "30",
+            "name" : "Canon EOS 5D"
+        },
+        {
+            "quantity" : "1000",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/demo\/hp_1-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$100.00",
+            "dominant_color" : "#8193a8",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$122.00",
+            "reviews" : "text_reviews",
+            "product_id" : "47",
+            "name" : "HP LP3065"
+        },
+        {
+            "quantity" : "951903",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/demo\/iphone_1-375x375.jpg",
+            "rating" : 5,
+            "formatted_special" : "",
+            "tax" : "$101.00",
+            "dominant_color" : "#8b8e8d",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$123.20",
+            "reviews" : "text_reviews",
+            "product_id" : "40",
+            "name" : "iPhone 4S"
+        }
+    ],
+    "partner_approve_required" : false,
+    "categories" : [
+        {
+            "dominant_color_icon" : "#a9959c",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/ar-375x187.jpg",
+            "child_status" : false,
+            "dominant_color" : "#151515",
+            "path" : "80",
+            "name" : "AR Products (8)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/icons\/ar-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#172d36",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/banner-1-375x187.png",
+            "child_status" : false,
+            "dominant_color" : "#e1e1e1",
+            "path" : "75",
+            "name" : "Gaming Zone (6)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-gaming-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#283033",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/banner-3-375x187.png",
+            "child_status" : true,
+            "dominant_color" : "#dbdbdb",
+            "path" : "71",
+            "name" : "Home Entertainment (17)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-home-entertainment-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#a1887a",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/banner-2-375x187.png",
+            "child_status" : false,
+            "dominant_color" : "#ededed",
+            "path" : "70",
+            "name" : "Musical Instruments (7)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-music-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#11234d",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/Headphones-375x187.jpg",
+            "child_status" : false,
+            "dominant_color" : "#ececec",
+            "path" : "62",
+            "name" : "Accessories (10)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-accessories-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#514a47",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/interview-2211354_1280-375x187.jpg",
+            "child_status" : true,
+            "dominant_color" : "#e3e3e3",
+            "path" : "59",
+            "name" : "Clothes (3)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-clothes-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#c1c8cc",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/banner_laptop1-375x187.png",
+            "child_status" : true,
+            "dominant_color" : "#e6e6e6",
+            "path" : "18",
+            "name" : "Laptops & Notebooks (10)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-laptops-and-notebooks-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#4d5050",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/DESktop-375x187.png",
+            "child_status" : true,
+            "dominant_color" : "#e9e9e9",
+            "path" : "25",
+            "name" : "Desktops (3)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-desktop-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#3e445b",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/banner-tablet1-375x187.png",
+            "child_status" : false,
+            "dominant_color" : "#e6e6e6",
+            "path" : "57",
+            "name" : "Tablets (4)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-tablet-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#bac4c5",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/Phones-375x187.png",
+            "child_status" : true,
+            "dominant_color" : "#ebebeb",
+            "path" : "24",
+            "name" : "Phones & PDAs (14)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-mobile-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#443f3f",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/camera-375x187.png",
+            "child_status" : false,
+            "dominant_color" : "#e1e1e1",
+            "path" : "33",
+            "name" : "Cameras (2)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-camera-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#2b5856",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/banners\/banner-ipod1-375x187.png",
+            "child_status" : false,
+            "dominant_color" : "#e7e7e7",
+            "path" : "34",
+            "name" : "MP3 Players (4)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/Network\/image\/cache\/catalog\/CategoryFlatICon\/icon-mp3-player-75x75.png"
+        }
+    ],
+    "guest_status" : true
+}

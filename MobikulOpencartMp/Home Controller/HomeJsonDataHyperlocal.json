@@ -1,0 +1,189 @@
+{
+    "currencies" : {
+        "currencies" : [
+            {
+                "title" : "€ Euro",
+                "code" : "EUR"
+            },
+            {
+                "title" : "£ Pound Sterling",
+                "code" : "GBP"
+            },
+            {
+                "title" : "$ US Dollar",
+                "code" : "USD"
+            }
+        ],
+        "text_currency" : "<b>$<\/b> Currency",
+        "code" : "USD"
+    },
+    "location" : {
+        "partners" : [
+            
+        ],
+        "latitude" : "28.05238370248725",
+        "session_location" : true,
+        "location" : "Unnamed Road, Uttar Pradesh 202142, India 202142 202142",
+        "longitude" : "77.91140969842671"
+    },
+    "best_product" : [
+        
+    ],
+    "error" : 0,
+    "popular_product" : [
+        
+    ],
+    "cart" : 0,
+    "categories" : [
+        {
+            "dominant_color_icon" : "#a9959c",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/ar-375x187.jpg",
+            "child_status" : false,
+            "dominant_color" : "#a9959c",
+            "path" : "179",
+            "name" : "Augmented Reality (0)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/ar-75x75.jpg"
+        },
+        {
+            "dominant_color_icon" : "#000000",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/mobile-category-icons\/clothes-375x187.jpeg",
+            "child_status" : true,
+            "dominant_color" : "#000000",
+            "path" : "170",
+            "name" : "Clothes (0)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/mobile-category-icons\/clothes-75x75.jpeg"
+        },
+        {
+            "dominant_color_icon" : "#c7c0cc",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/data\/demo\/macbook_air_1-375x187.jpg",
+            "child_status" : true,
+            "dominant_color" : "#6090b7",
+            "path" : "69",
+            "name" : "Electronics (0)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/demo\/apple_cinema_30-75x75.jpg"
+        },
+        {
+            "dominant_color_icon" : "#92533b",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/data\/6-375x187.jpg",
+            "child_status" : true,
+            "dominant_color" : "#000000",
+            "path" : "59",
+            "name" : "Fashion (0)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/mobile-category-icons\/clothes-75x75.jpeg"
+        },
+        {
+            "dominant_color_icon" : "#454a2a",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/data\/food\/salads5-375x187.jpg",
+            "child_status" : true,
+            "dominant_color" : "#000000",
+            "path" : "155",
+            "name" : "Food (0)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/mobile-category-icons\/images-75x75.jpeg"
+        },
+        {
+            "dominant_color_icon" : "#485267",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/mobile-banners\/download%20(10)-375x187.png",
+            "child_status" : false,
+            "dominant_color" : "#bca88c",
+            "path" : "172",
+            "name" : "Best Products (0)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/clothes-1839935_1280-90x90-75x75.jpg"
+        }
+    ],
+    "featured_product" : [
+        
+    ],
+    "partner" : 0,
+    "guest_status" : true,
+    "language" : "1",
+    "banners" : [
+        {
+            "dominant_color" : "#c98696",
+            "title" : "Test1",
+            "type" : "product",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/mobile-banners\/accessories-375x187.png",
+            "link" : "41"
+        },
+        {
+            "dominant_color" : "#d7e2ef",
+            "title" : "Collection",
+            "type" : "product",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/mobile-banners\/download%20(3)-375x187.png",
+            "link" : "40"
+        }
+    ],
+    "marketplace_status" : true,
+    "home_sequence" : [
+        "partners",
+        "banner",
+        "category",
+        "popular",
+        "best",
+        "featured",
+        "latest",
+        "carousel",
+        "recently"
+    ],
+    "carousel" : [
+        {
+            "dominant_color" : "#e3e6eb",
+            "title" : "Apple",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/demo\/apple_logo-125x125.jpg",
+            "link" : "8"
+        },
+        {
+            "dominant_color" : "#f9dedf",
+            "title" : "canon",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/image\/cache\/catalog\/demo\/canon_logo-125x125.jpg",
+            "link" : "8"
+        }
+    ],
+    "partner_approve_required" : false,
+    "latest_product" : [
+        
+    ],
+    "languages" : {
+        "code" : "en-gb",
+        "text_language" : "Language",
+        "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/catalog\/language\/en-gb\/en-gb.png",
+        "languages" : [
+            {
+                "name" : "English",
+                "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/catalog\/language\/en-gb\/en-gb.png",
+                "code" : "en-gb"
+            },
+            {
+                "name" : "Arabic",
+                "image" : "https:\/\/oc.webkul.com\/mobikul\/hyperlocal\/catalog\/language\/ar\/ar.png",
+                "code" : "ar"
+            }
+        ]
+    },
+    "footerMenu" : [
+        {
+            "status" : "1",
+            "information_id" : "4",
+            "title" : "About Us",
+            "sort_order" : "1"
+        },
+        {
+            "status" : "1",
+            "information_id" : "6",
+            "title" : "Delivery Information",
+            "sort_order" : "2"
+        },
+        {
+            "status" : "1",
+            "information_id" : "3",
+            "title" : "Privacy Policy",
+            "sort_order" : "3"
+        },
+        {
+            "status" : "1",
+            "information_id" : "5",
+            "title" : "Terms & Conditions",
+            "sort_order" : "4"
+        }
+    ],
+    "hyperlocal_status" : true
+}

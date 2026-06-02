@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="ArbFONTS-URW-DIN-Arabic-Bold.ttf">
+            <string>URWDINArabic-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="HeadingSellCell" rowHeight="61" id="KGk-i7-Jjw" customClass="HeadingSellCell" customModule="bigcart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="632" height="61"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="632" height="61"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="r2a-EO-G1E">
+                        <rect key="frame" x="5" y="5" width="622" height="51"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7XC-Vi-693">
+                                <rect key="frame" x="8" y="16" width="38.5" height="19.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Bold" family="URW DIN Arabic" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="TEf-wk-Zre">
+                                <rect key="frame" x="565" y="11" width="49" height="29"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Bold" family="URW DIN Arabic" pointSize="13"/>
+                                <state key="normal" title="View All">
+                                    <color key="titleColor" name="MainColor"/>
+                                </state>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="TEf-wk-Zre" firstAttribute="centerY" secondItem="r2a-EO-G1E" secondAttribute="centerY" id="2aD-s8-DRe"/>
+                            <constraint firstItem="7XC-Vi-693" firstAttribute="centerY" secondItem="r2a-EO-G1E" secondAttribute="centerY" id="69C-Q1-ujo"/>
+                            <constraint firstItem="7XC-Vi-693" firstAttribute="leading" secondItem="r2a-EO-G1E" secondAttribute="leading" constant="8" id="DCH-mq-4QA"/>
+                            <constraint firstAttribute="trailing" secondItem="TEf-wk-Zre" secondAttribute="trailing" constant="8" id="JvM-bY-uDf"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" systemColor="groupTableViewBackgroundColor"/>
+                <constraints>
+                    <constraint firstItem="r2a-EO-G1E" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="1YE-Nm-P5l"/>
+                    <constraint firstAttribute="bottom" secondItem="r2a-EO-G1E" secondAttribute="bottom" constant="5" id="aBi-h3-nCc"/>
+                    <constraint firstItem="r2a-EO-G1E" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="csa-ap-ovZ"/>
+                    <constraint firstAttribute="trailing" secondItem="r2a-EO-G1E" secondAttribute="trailing" constant="5" id="sPW-nT-8kI"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="name" destination="7XC-Vi-693" id="6YE-ue-Afi"/>
+                <outlet property="viewAllButton" destination="TEf-wk-Zre" id="GJe-Or-McF"/>
+            </connections>
+            <point key="canvasLocation" x="-116.8" y="25.637181409295355"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="MainColor">
+            <color red="0.95294117647058818" green="0.73725490196078436" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="groupTableViewBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

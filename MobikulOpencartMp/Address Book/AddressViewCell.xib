@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="ArbFONTS-URW-DIN-Arabic-Medium.ttf">
+            <string>URWDINArabic-Medium</string>
+        </array>
+        <array key="ArbFONTS-URW-DIN-Arabic.ttf">
+            <string>URWDINArabic-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="AddressViewCell" rowHeight="243" id="KGk-i7-Jjw" customClass="AddressViewCell" customModule="bigcart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="571" height="243"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="571" height="243"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kPx-QW-5za">
+                        <rect key="frame" x="11" y="11" width="550" height="221.5"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Address" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UDT-Pl-Y20">
+                                <rect key="frame" x="10" y="8" width="530" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="20" id="Ii1-50-y1e"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Medium" family="URW DIN Arabic" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" verticalCompressionResistancePriority="751" text="Label" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Lnd-iK-zvz">
+                                <rect key="frame" x="10" y="38" width="452" height="115.5"/>
+                                <color key="tintColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="aa8-Mu-pTE">
+                                <rect key="frame" x="10" y="163.5" width="530" height="50"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hG5-d6-jpm">
+                                        <rect key="frame" x="0.0" y="0.0" width="255" height="50"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Medium" family="URW DIN Arabic" pointSize="13"/>
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="EDIT " image="pencil 1">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="n6X-7d-yH9">
+                                        <rect key="frame" x="275" y="0.0" width="255" height="50"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="DELETE" image="trash.fill" catalog="system">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="jp7-a0-Qwq"/>
+                                </constraints>
+                            </stackView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="hAu-9K-i7R">
+                                <rect key="frame" x="472" y="28" width="70" height="30"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Default" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MVa-KN-6Hp">
+                                        <rect key="frame" x="17" y="8" width="36.5" height="14.5"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="localizeKey" value="default"/>
+                                        </userDefinedRuntimeAttributes>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" red="0.96470588450000005" green="0.90980386729999996" blue="0.70588237050000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="70" id="Sty-Uj-5Xn"/>
+                                    <constraint firstItem="MVa-KN-6Hp" firstAttribute="centerY" secondItem="hAu-9K-i7R" secondAttribute="centerY" id="aUa-7i-yQN"/>
+                                    <constraint firstItem="MVa-KN-6Hp" firstAttribute="centerX" secondItem="hAu-9K-i7R" secondAttribute="centerX" id="fHt-pV-9fr"/>
+                                    <constraint firstAttribute="height" constant="30" id="rfd-gR-wHv"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" name="BACKGROUND_CELL"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="aa8-Mu-pTE" secondAttribute="bottom" constant="8" id="0I1-nI-udv"/>
+                            <constraint firstItem="UDT-Pl-Y20" firstAttribute="leading" secondItem="kPx-QW-5za" secondAttribute="leading" constant="10" id="0hU-7E-hqh"/>
+                            <constraint firstAttribute="trailing" secondItem="UDT-Pl-Y20" secondAttribute="trailing" constant="10" id="1Sx-gy-8iv"/>
+                            <constraint firstAttribute="trailing" secondItem="aa8-Mu-pTE" secondAttribute="trailing" constant="10" id="6M5-Mm-tdh"/>
+                            <constraint firstItem="UDT-Pl-Y20" firstAttribute="top" secondItem="kPx-QW-5za" secondAttribute="top" constant="8" id="9Zd-uQ-YjO"/>
+                            <constraint firstItem="Lnd-iK-zvz" firstAttribute="leading" secondItem="kPx-QW-5za" secondAttribute="leading" constant="10" id="OX9-ze-rqF"/>
+                            <constraint firstItem="aa8-Mu-pTE" firstAttribute="leading" secondItem="kPx-QW-5za" secondAttribute="leading" constant="10" id="dKw-Pr-O57"/>
+                            <constraint firstItem="hAu-9K-i7R" firstAttribute="top" secondItem="UDT-Pl-Y20" secondAttribute="bottom" id="fzn-YM-iM9"/>
+                            <constraint firstItem="aa8-Mu-pTE" firstAttribute="top" secondItem="Lnd-iK-zvz" secondAttribute="bottom" constant="10" id="rwI-GI-xcX"/>
+                            <constraint firstItem="Lnd-iK-zvz" firstAttribute="top" secondItem="UDT-Pl-Y20" secondAttribute="bottom" constant="10" id="ss2-JC-V8J"/>
+                            <constraint firstItem="hAu-9K-i7R" firstAttribute="leading" secondItem="Lnd-iK-zvz" secondAttribute="trailing" constant="10" id="yjX-uz-o5H"/>
+                            <constraint firstAttribute="trailing" secondItem="hAu-9K-i7R" secondAttribute="trailing" constant="8" id="yno-Ho-7cY"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="kPx-QW-5za" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="11" id="Dgc-TE-0xw"/>
+                    <constraint firstAttribute="bottom" secondItem="kPx-QW-5za" secondAttribute="bottom" constant="10.5" id="E17-x5-pc9"/>
+                    <constraint firstAttribute="trailing" secondItem="kPx-QW-5za" secondAttribute="trailing" constant="10" id="mMh-X2-hbh"/>
+                    <constraint firstItem="kPx-QW-5za" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="11" id="vFe-s9-F9o"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="addressLabel" destination="UDT-Pl-Y20" id="DlS-7q-QhQ"/>
+                <outlet property="addressValue" destination="Lnd-iK-zvz" id="GW7-N7-Rlo"/>
+                <outlet property="defulteView" destination="hAu-9K-i7R" id="Won-iR-7Sd"/>
+                <outlet property="deleteButton" destination="n6X-7d-yH9" id="fc9-Fd-4LY"/>
+                <outlet property="editButton" destination="hG5-d6-jpm" id="fkq-Xr-l1k"/>
+                <outlet property="mainView" destination="kPx-QW-5za" id="ClL-3T-LOT"/>
+            </connections>
+            <point key="canvasLocation" x="-208.80000000000001" y="-86.806596701649184"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="pencil 1" width="12" height="12"/>
+        <image name="trash.fill" catalog="system" width="117" height="128"/>
+        <namedColor name="BACKGROUND_CELL">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

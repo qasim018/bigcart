@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="ArbFONTS-URW-DIN-Arabic.ttf">
+            <string>URWDINArabic-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="109" id="KGk-i7-Jjw" customClass="GeneralFieldTableCell" customModule="bigcart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="109"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="109"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="line" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Wtd-Sg-Xje" customClass="MDCOutlinedTextField">
+                        <rect key="frame" x="15" y="15" width="290" height="50"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="mpt-ps-L9x"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                        <textInputTraits key="textInputTraits"/>
+                        <connections>
+                            <action selector="valueChanged:" destination="KGk-i7-Jjw" eventType="editingChanged" id="kUZ-Xd-o4p"/>
+                            <outlet property="delegate" destination="KGk-i7-Jjw" id="aZI-O5-cC1"/>
+                        </connections>
+                    </textField>
+                </subviews>
+                <color key="backgroundColor" name="BACKGROUND_CELL"/>
+                <constraints>
+                    <constraint firstItem="Wtd-Sg-Xje" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="15" id="5rR-3A-nHI"/>
+                    <constraint firstAttribute="trailing" secondItem="Wtd-Sg-Xje" secondAttribute="trailing" constant="15" id="Aq6-Uz-bo1"/>
+                    <constraint firstAttribute="bottom" secondItem="Wtd-Sg-Xje" secondAttribute="bottom" constant="15" id="IEw-St-THd"/>
+                    <constraint firstItem="Wtd-Sg-Xje" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="yXY-MO-dla"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="value" destination="Wtd-Sg-Xje" id="AMt-bO-qGB"/>
+            </connections>
+            <point key="canvasLocation" x="24" y="46.326836581709152"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="BACKGROUND_CELL">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

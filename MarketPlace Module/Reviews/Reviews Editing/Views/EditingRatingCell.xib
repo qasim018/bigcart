@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="EditingRatingCell" rowHeight="115" id="KGk-i7-Jjw" customClass="EditingRatingCell" customModule="MobikulOpencartMp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="471" height="115"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="471" height="115"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DTS-C1-wZO">
+                        <rect key="frame" x="10" y="10" width="451" height="95"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ratings" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gnw-XA-0ko">
+                                <rect key="frame" x="10" y="10" width="431" height="31"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fWP-DC-pPS" customClass="HCSStarRatingView">
+                                <rect key="frame" x="10" y="49" width="180" height="40"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <color key="tintColor" systemColor="systemBlueColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="180" id="B3x-9H-gwz"/>
+                                    <constraint firstAttribute="height" constant="40" id="gOt-Hs-bPo"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="maximumValue">
+                                        <integer key="value" value="5"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="minimumValue">
+                                        <real key="value" value="1"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="allowsHalfStars" value="YES"/>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="ratingClick:" destination="KGk-i7-Jjw" eventType="valueChanged" id="7Xi-ay-GmL"/>
+                                </connections>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" name="BACKGROUND_CELL"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="gnw-XA-0ko" secondAttribute="trailing" constant="10" id="43z-0K-esP"/>
+                            <constraint firstItem="fWP-DC-pPS" firstAttribute="leading" secondItem="gnw-XA-0ko" secondAttribute="leading" id="4ps-OE-u3a"/>
+                            <constraint firstItem="gnw-XA-0ko" firstAttribute="top" secondItem="DTS-C1-wZO" secondAttribute="top" constant="10" id="GBC-TQ-UsM"/>
+                            <constraint firstItem="fWP-DC-pPS" firstAttribute="top" secondItem="gnw-XA-0ko" secondAttribute="bottom" constant="8" id="bkH-w7-d5V"/>
+                            <constraint firstAttribute="bottom" secondItem="fWP-DC-pPS" secondAttribute="bottom" constant="6" id="dFj-pY-X9n"/>
+                            <constraint firstItem="gnw-XA-0ko" firstAttribute="leading" secondItem="DTS-C1-wZO" secondAttribute="leading" constant="10" id="isI-VI-oLf"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="DTS-C1-wZO" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="18I-m8-h14"/>
+                    <constraint firstAttribute="trailing" secondItem="DTS-C1-wZO" secondAttribute="trailing" constant="10" id="G9n-US-TRd"/>
+                    <constraint firstItem="DTS-C1-wZO" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="rpU-Th-mM3"/>
+                    <constraint firstAttribute="bottom" secondItem="DTS-C1-wZO" secondAttribute="bottom" constant="10" id="shc-qB-Fzm"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="mainView" destination="DTS-C1-wZO" id="2gi-A8-dyq"/>
+                <outlet property="ratingLabel" destination="gnw-XA-0ko" id="Je5-vu-ccO"/>
+                <outlet property="ratingValue" destination="fWP-DC-pPS" id="TGL-zf-Gnw"/>
+            </connections>
+            <point key="canvasLocation" x="-192.0289855072464" y="31.138392857142854"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="BACKGROUND_CELL">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

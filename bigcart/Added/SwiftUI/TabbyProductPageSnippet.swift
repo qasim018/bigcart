@@ -1,0 +1,108 @@
+//
+//  TabbyPresentationSnippet.swift
+//  TabbyDemo
+//
+//  Created by ilya.kuznetsov on 12.09.2021.
+//
+
+import SwiftUI
+
+@available(iOS 14.0, macOS 11, *)
+public struct TabbyProductPageSnippet: View {
+    @State private var isOpened: Bool = false
+    @Environment(\.layoutDirection) var direction
+    
+    func toggleOpen() -> Void {
+        isOpened.toggle()
+    }
+    
+    let amount: Double
+    let currency: CurrencyTabby
+    let withCurrencyInArabic: Bool
+    var urls: (String, String) = ("", "")
+    
+    public init(amount: Double, currency: CurrencyTabby, preferCurrencyInArabic: Bool? = nil) {
+        self.amount = amount
+        self.currency = currency
+        self.withCurrencyInArabic = preferCurrencyInArabic ?? false
+        let urlEn =  "\(webViewUrls[.en]!)?price=\(amount)&currency=\(currency.rawValue)&source=sdk"
+        let urlAr =  "\(webViewUrls[.ar]!)?price=\(amount)&currency=\(currency.rawValue)&source=sdk"
+        self.urls = (urlEn, urlAr)
+    }
+    
+    public var body: some View {
+        let isRTL = direction == .rightToLeft
+        let textNode1 = String(format: "snippetTitle1".localized)
+        let textNode2 = String(format: "snippetAmount".localized, "\((amount/4).withFormattedAmount)", "\(currency.localized(l: withCurrencyInArabic && isRTL ? .ar : nil))")
+        let textNode3 =  String(format: "snippetTitle2".localized)
+        
+        let learnMoreText = String(format: "learnMore".localized)
+        
+        return ZStack {
+            VStack(alignment: .leading) {
+                HStack(alignment: .top) {
+                    VStack(alignment: .leading) {
+                        Text(textNode1)
+                            .tabbyStyle(.interBody)
+                        + Text(textNode2)
+                            .tabbyStyle(.interBodyBold)
+                        + Text(textNode3)
+                            .tabbyStyle(.interBody)
+                        + Text(learnMoreText)
+                            .tabbyStyle(.interBody)
+                        
+                            .underline()
+                        
+                    }
+                    .frame(minWidth: 0,
+                           maxWidth: .infinity,
+                           minHeight: 0,
+                           alignment: .leading)
+                    Logo()
+                }
+            }
+            
+            .padding(.horizontal, 16)
+            .padding(.vertical, 16)
+            .background(Color(.white))
+            .cornerRadius(8)
+            .overlay(
+                RoundedRectangle(cornerRadius: 8)
+                    .stroke(borderColor, lineWidth: 1)
+            )
+            
+            .padding(.horizontal, 16)
+            .environment(\.layoutDirection, isRTL ? .rightToLeft : .leftToRight)
+            .onTapGesture {
+                toggleOpen()
+            }
+        }
+        .sheet(isPresented: $isOpened, content: {
+            SafariTabbyView(lang: isRTL ? Lang.ar : Lang.en, customUrl: isRTL ? self.urls.1 : self.urls.0)
+        })
+    }
+}
+
+
+// MARK: - PREVIEW
+
+@available(iOS 14.0, macOS 11, *)
+struct TabbyProductPageSnippet_Previews: PreviewProvider {
+    static var previews: some View {
+        VStack {
+            TabbyProductPageSnippet(amount: 1990, currency: .QAR)
+            
+            TabbyProductPageSnippet(amount: 1990, currency: .AED)
+            
+            TabbyProductPageSnippet(amount: 1990, currency: .QAR)
+                .environment(\.layoutDirection, .rightToLeft)
+                .environment(\.locale, Locale(identifier: "ar"))
+            
+            TabbyProductPageSnippet(amount: 1990, currency: .SAR, preferCurrencyInArabic: true)
+                .environment(\.layoutDirection, .rightToLeft)
+                .environment(\.locale, Locale(identifier: "ar"))
+        }
+        .preferredColorScheme(.light)
+    }
+    
+}

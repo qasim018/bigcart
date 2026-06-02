@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="373" id="KGk-i7-Jjw" customClass="ConfirmationTVCell" customModule="bigcart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="427" height="519"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="427" height="519"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6Un-vh-lIC">
+                        <rect key="frame" x="15" y="5" width="397" height="509"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="0eu-mO-cg8">
+                                <rect key="frame" x="12" y="31" width="373" height="284"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="284" id="gcp-9h-E0c"/>
+                                </constraints>
+                            </tableView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="PRODUCTS" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MVL-KT-kRm">
+                                <rect key="frame" x="14" y="2" width="377" height="25"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="MDH-KC-dUG"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="0eu-mO-cg8" secondAttribute="bottom" constant="10" id="6JS-b8-5vG"/>
+                            <constraint firstItem="0eu-mO-cg8" firstAttribute="leading" secondItem="6Un-vh-lIC" secondAttribute="leading" constant="12" id="WbC-gR-W0C"/>
+                            <constraint firstItem="MVL-KT-kRm" firstAttribute="leading" secondItem="6Un-vh-lIC" secondAttribute="leading" constant="14" id="bzs-c7-aCR"/>
+                            <constraint firstAttribute="trailing" secondItem="0eu-mO-cg8" secondAttribute="trailing" constant="12" id="fwK-Ck-ITc"/>
+                            <constraint firstAttribute="trailing" secondItem="MVL-KT-kRm" secondAttribute="trailing" constant="6" id="hf2-Ne-syK"/>
+                            <constraint firstItem="0eu-mO-cg8" firstAttribute="top" secondItem="MVL-KT-kRm" secondAttribute="bottom" constant="4" id="npZ-zW-bbc"/>
+                            <constraint firstItem="MVL-KT-kRm" firstAttribute="top" secondItem="6Un-vh-lIC" secondAttribute="top" constant="2" id="yxM-1g-fcU"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="6Un-vh-lIC" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="1dc-RP-TCe"/>
+                    <constraint firstItem="6Un-vh-lIC" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="478-6u-fa7"/>
+                    <constraint firstAttribute="trailing" secondItem="6Un-vh-lIC" secondAttribute="trailing" constant="15" id="Nt4-IM-kGE"/>
+                    <constraint firstAttribute="bottom" secondItem="6Un-vh-lIC" secondAttribute="bottom" constant="5" id="QK7-rb-HPC"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="labelpaymentMethod" destination="MVL-KT-kRm" id="PkB-1J-nrI"/>
+                <outlet property="tableViewHeightConstraint" destination="gcp-9h-E0c" id="a3f-Vm-pzq"/>
+                <outlet property="tableview" destination="0eu-mO-cg8" id="ctA-hc-1P3"/>
+                <outlet property="viewBack" destination="6Un-vh-lIC" id="5Bi-AA-SNu"/>
+            </connections>
+            <point key="canvasLocation" x="40.458015267175568" y="-108.80281690140846"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

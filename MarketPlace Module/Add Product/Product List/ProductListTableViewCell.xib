@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="ArbFONTS-URW-DIN-Arabic.ttf">
+            <string>URWDINArabic-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="174" id="KGk-i7-Jjw" customClass="ProductListTableViewCell" customModule="bigcart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="326" height="237"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="326" height="237"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="d13-yb-TSV">
+                        <rect key="frame" x="10" y="10" width="306" height="217"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="sNz-ON-Qdf">
+                                <rect key="frame" x="10" y="10" width="120" height="120"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="120" id="ZBg-sz-Yus"/>
+                                    <constraint firstAttribute="width" constant="120" id="jPc-QZ-cQM"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalCompressionResistancePriority="751" text="sd" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EXd-Jl-qBa">
+                                <rect key="frame" x="140" y="10" width="156" height="34"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Quantity :" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="54d-PW-Ikj">
+                                <rect key="frame" x="140" y="52" width="47" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="753" text="Value" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OqI-4l-AhL">
+                                <rect key="frame" x="192" y="52" width="104" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Sold :" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rnv-Be-K2u">
+                                <rect key="frame" x="140" y="70.5" width="47" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="752" text="Value" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KhU-Je-A04">
+                                <rect key="frame" x="192" y="70.5" width="104" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Earned :" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bgF-7E-kLS">
+                                <rect key="frame" x="140" y="89" width="47" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="751" text="Value" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ISQ-pp-nCk">
+                                <rect key="frame" x="192" y="89" width="104" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Price :" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Zga-kW-jAO">
+                                <rect key="frame" x="140" y="107.5" width="47" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Value" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mQy-gs-KHS">
+                                <rect key="frame" x="192" y="107.5" width="104" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Model :" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="alJ-Gw-Og4">
+                                <rect key="frame" x="140" y="126" width="47" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="751" text="Value" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iLt-VW-1vD">
+                                <rect key="frame" x="192" y="126" width="104" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Status :" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oBY-yV-Lcf">
+                                <rect key="frame" x="140" y="144.5" width="47" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="752" text="Value" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kwN-6a-uzt">
+                                <rect key="frame" x="192" y="144.5" width="104" height="14.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="11"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ysT-Th-eZ0">
+                                <rect key="frame" x="10" y="167" width="135.5" height="40"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="4rd-D6-nY9"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Edit"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ADS-qG-4yl">
+                                <rect key="frame" x="160.5" y="167" width="135.5" height="40"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="iG3-dB-Cfj"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Delete"/>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" name="BACKGROUND_CELL"/>
+                        <constraints>
+                            <constraint firstItem="bgF-7E-kLS" firstAttribute="width" secondItem="Zga-kW-jAO" secondAttribute="width" id="0DC-FR-O3f"/>
+                            <constraint firstItem="oBY-yV-Lcf" firstAttribute="leading" secondItem="alJ-Gw-Og4" secondAttribute="leading" id="12N-g6-LEe"/>
+                            <constraint firstItem="kwN-6a-uzt" firstAttribute="leading" secondItem="oBY-yV-Lcf" secondAttribute="trailing" constant="5" id="16d-jG-d9N"/>
+                            <constraint firstAttribute="bottom" secondItem="ADS-qG-4yl" secondAttribute="bottom" constant="10" id="1KC-ih-6YE"/>
+                            <constraint firstItem="Rnv-Be-K2u" firstAttribute="top" secondItem="KhU-Je-A04" secondAttribute="top" id="2EB-Qf-dVt"/>
+                            <constraint firstItem="alJ-Gw-Og4" firstAttribute="trailing" secondItem="Zga-kW-jAO" secondAttribute="trailing" id="4SZ-fE-AhZ"/>
+                            <constraint firstItem="kwN-6a-uzt" firstAttribute="trailing" secondItem="iLt-VW-1vD" secondAttribute="trailing" id="4nw-5K-QVK"/>
+                            <constraint firstItem="ISQ-pp-nCk" firstAttribute="leading" secondItem="bgF-7E-kLS" secondAttribute="trailing" constant="5" id="60G-su-yw3"/>
+                            <constraint firstItem="sNz-ON-Qdf" firstAttribute="leading" secondItem="d13-yb-TSV" secondAttribute="leading" constant="10" id="77d-4H-GBT"/>
+                            <constraint firstItem="ISQ-pp-nCk" firstAttribute="top" secondItem="KhU-Je-A04" secondAttribute="bottom" constant="4" id="7DB-tq-LIX"/>
+                            <constraint firstItem="Rnv-Be-K2u" firstAttribute="leading" secondItem="54d-PW-Ikj" secondAttribute="leading" id="7RP-00-D0e"/>
+                            <constraint firstItem="KhU-Je-A04" firstAttribute="top" secondItem="OqI-4l-AhL" secondAttribute="bottom" constant="4" id="8f0-9c-yh5"/>
+                            <constraint firstItem="EXd-Jl-qBa" firstAttribute="top" secondItem="sNz-ON-Qdf" secondAttribute="top" id="9kl-FG-Gow"/>
+                            <constraint firstItem="ADS-qG-4yl" firstAttribute="top" secondItem="kwN-6a-uzt" secondAttribute="bottom" constant="8" id="9w7-j8-sTV"/>
+                            <constraint firstItem="oBY-yV-Lcf" firstAttribute="top" secondItem="kwN-6a-uzt" secondAttribute="top" id="9xe-Bh-g1V"/>
+                            <constraint firstItem="bgF-7E-kLS" firstAttribute="top" secondItem="ISQ-pp-nCk" secondAttribute="top" id="A49-sw-eA7"/>
+                            <constraint firstItem="Zga-kW-jAO" firstAttribute="width" secondItem="alJ-Gw-Og4" secondAttribute="width" id="BMn-yv-Abs"/>
+                            <constraint firstItem="ISQ-pp-nCk" firstAttribute="trailing" secondItem="KhU-Je-A04" secondAttribute="trailing" id="CuQ-xV-Gnj"/>
+                            <constraint firstItem="ysT-Th-eZ0" firstAttribute="width" secondItem="ADS-qG-4yl" secondAttribute="width" id="DyT-pD-nWr"/>
+                            <constraint firstItem="Zga-kW-jAO" firstAttribute="leading" secondItem="bgF-7E-kLS" secondAttribute="leading" id="FtI-Xz-EBH"/>
+                            <constraint firstItem="Rnv-Be-K2u" firstAttribute="trailing" secondItem="54d-PW-Ikj" secondAttribute="trailing" id="Gdi-eZ-asz"/>
+                            <constraint firstItem="KhU-Je-A04" firstAttribute="leading" secondItem="Rnv-Be-K2u" secondAttribute="trailing" constant="5" id="HmO-gp-hNc"/>
+                            <constraint firstItem="EXd-Jl-qBa" firstAttribute="leading" secondItem="sNz-ON-Qdf" secondAttribute="trailing" constant="10" id="JIf-Cr-PvN"/>
+                            <constraint firstItem="alJ-Gw-Og4" firstAttribute="width" secondItem="oBY-yV-Lcf" secondAttribute="width" id="JPR-e4-4hV"/>
+                            <constraint firstAttribute="trailing" secondItem="ADS-qG-4yl" secondAttribute="trailing" constant="10" id="Jfd-n7-vty"/>
+                            <constraint firstItem="OqI-4l-AhL" firstAttribute="leading" secondItem="54d-PW-Ikj" secondAttribute="trailing" constant="5" id="L8Q-tM-ahO"/>
+                            <constraint firstItem="kwN-6a-uzt" firstAttribute="top" secondItem="iLt-VW-1vD" secondAttribute="bottom" constant="4" id="MnZ-88-AI9"/>
+                            <constraint firstItem="alJ-Gw-Og4" firstAttribute="leading" secondItem="Zga-kW-jAO" secondAttribute="leading" id="NWz-wR-s9V"/>
+                            <constraint firstItem="Zga-kW-jAO" firstAttribute="top" secondItem="mQy-gs-KHS" secondAttribute="top" id="OcC-Xc-9Vt"/>
+                            <constraint firstItem="iLt-VW-1vD" firstAttribute="top" secondItem="mQy-gs-KHS" secondAttribute="bottom" constant="4" id="P4g-64-vex"/>
+                            <constraint firstAttribute="bottom" secondItem="ysT-Th-eZ0" secondAttribute="bottom" constant="10" id="Q7l-dg-8P6"/>
+                            <constraint firstItem="bgF-7E-kLS" firstAttribute="leading" secondItem="Rnv-Be-K2u" secondAttribute="leading" id="QXP-vl-yZb"/>
+                            <constraint firstItem="mQy-gs-KHS" firstAttribute="leading" secondItem="Zga-kW-jAO" secondAttribute="trailing" constant="5" id="T5Y-Oi-xbD"/>
+                            <constraint firstItem="54d-PW-Ikj" firstAttribute="leading" secondItem="EXd-Jl-qBa" secondAttribute="leading" id="WlN-1q-93Z"/>
+                            <constraint firstItem="mQy-gs-KHS" firstAttribute="top" secondItem="ISQ-pp-nCk" secondAttribute="bottom" constant="4" id="Ww7-Ne-Pbh"/>
+                            <constraint firstItem="OqI-4l-AhL" firstAttribute="top" secondItem="EXd-Jl-qBa" secondAttribute="bottom" constant="8" id="ZWC-Nl-OZQ"/>
+                            <constraint firstItem="bgF-7E-kLS" firstAttribute="trailing" secondItem="Rnv-Be-K2u" secondAttribute="trailing" id="a6r-1z-BxJ"/>
+                            <constraint firstAttribute="trailing" secondItem="OqI-4l-AhL" secondAttribute="trailing" constant="10" id="btB-UV-0Ox"/>
+                            <constraint firstItem="oBY-yV-Lcf" firstAttribute="trailing" secondItem="alJ-Gw-Og4" secondAttribute="trailing" id="fyJ-5a-ntY"/>
+                            <constraint firstItem="KhU-Je-A04" firstAttribute="trailing" secondItem="OqI-4l-AhL" secondAttribute="trailing" id="hb9-zb-40f"/>
+                            <constraint firstAttribute="trailing" secondItem="EXd-Jl-qBa" secondAttribute="trailing" constant="10" id="ivg-oH-jEe"/>
+                            <constraint firstItem="iLt-VW-1vD" firstAttribute="leading" secondItem="alJ-Gw-Og4" secondAttribute="trailing" constant="5" id="lYc-iT-Gwe"/>
+                            <constraint firstItem="sNz-ON-Qdf" firstAttribute="top" secondItem="d13-yb-TSV" secondAttribute="top" constant="10" id="m7e-AZ-Iy1"/>
+                            <constraint firstItem="alJ-Gw-Og4" firstAttribute="top" secondItem="iLt-VW-1vD" secondAttribute="top" id="mW4-kX-0Ru"/>
+                            <constraint firstItem="54d-PW-Ikj" firstAttribute="top" secondItem="OqI-4l-AhL" secondAttribute="top" id="nxn-hl-5ro"/>
+                            <constraint firstItem="ysT-Th-eZ0" firstAttribute="leading" secondItem="d13-yb-TSV" secondAttribute="leading" constant="10" id="oSl-FV-iJI"/>
+                            <constraint firstItem="Zga-kW-jAO" firstAttribute="trailing" secondItem="bgF-7E-kLS" secondAttribute="trailing" id="ogg-ge-6fG"/>
+                            <constraint firstItem="mQy-gs-KHS" firstAttribute="trailing" secondItem="ISQ-pp-nCk" secondAttribute="trailing" id="qdf-JU-G7d"/>
+                            <constraint firstItem="Rnv-Be-K2u" firstAttribute="width" secondItem="bgF-7E-kLS" secondAttribute="width" id="rMJ-tc-AtP"/>
+                            <constraint firstItem="iLt-VW-1vD" firstAttribute="trailing" secondItem="mQy-gs-KHS" secondAttribute="trailing" id="teV-Vf-lIa"/>
+                            <constraint firstItem="ADS-qG-4yl" firstAttribute="leading" secondItem="ysT-Th-eZ0" secondAttribute="trailing" constant="15" id="w8r-16-nci"/>
+                            <constraint firstItem="54d-PW-Ikj" firstAttribute="width" secondItem="Rnv-Be-K2u" secondAttribute="width" id="zfP-yH-7X1"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="d13-yb-TSV" secondAttribute="bottom" constant="10" id="3hr-hJ-vl2"/>
+                    <constraint firstItem="d13-yb-TSV" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="DBN-Hh-K7S"/>
+                    <constraint firstAttribute="trailing" secondItem="d13-yb-TSV" secondAttribute="trailing" constant="10" id="I3e-qo-mTR"/>
+                    <constraint firstItem="d13-yb-TSV" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="aSN-ue-5Hf"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="deleteBtn" destination="ADS-qG-4yl" id="X31-G9-WTc"/>
+                <outlet property="earnedTitle" destination="bgF-7E-kLS" id="TLN-VM-irn"/>
+                <outlet property="earnedVal" destination="ISQ-pp-nCk" id="xSl-q3-JEl"/>
+                <outlet property="editBtn" destination="ysT-Th-eZ0" id="kih-NN-vcd"/>
+                <outlet property="mainView" destination="d13-yb-TSV" id="MXI-aH-bV5"/>
+                <outlet property="modelTitle" destination="alJ-Gw-Og4" id="U5a-zw-idz"/>
+                <outlet property="modelVal" destination="iLt-VW-1vD" id="14n-gq-IDa"/>
+                <outlet property="priceTitle" destination="Zga-kW-jAO" id="eGd-hq-UKA"/>
+                <outlet property="priceVal" destination="mQy-gs-KHS" id="dIe-X2-xeX"/>
+                <outlet property="productImg" destination="sNz-ON-Qdf" id="jch-RY-4Pd"/>
+                <outlet property="productName" destination="EXd-Jl-qBa" id="lO7-CQ-mjh"/>
+                <outlet property="qtyTitle" destination="54d-PW-Ikj" id="Xnz-vO-8Xj"/>
+                <outlet property="qtyVal" destination="OqI-4l-AhL" id="A8B-8e-LNx"/>
+                <outlet property="soldTitle" destination="Rnv-Be-K2u" id="aF4-nL-xkf"/>
+                <outlet property="soldVal" destination="KhU-Je-A04" id="T18-hf-BWj"/>
+                <outlet property="statusTitle" destination="oBY-yV-Lcf" id="tPn-wY-zuY"/>
+                <outlet property="statusVal" destination="kwN-6a-uzt" id="7F3-oV-Ilv"/>
+            </connections>
+            <point key="canvasLocation" x="137.59999999999999" y="-31.934032983508249"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="BACKGROUND_CELL">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

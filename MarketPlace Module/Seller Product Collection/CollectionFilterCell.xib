@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="CollectionFilterCell" rowHeight="63" id="KGk-i7-Jjw" customClass="CollectionFilterCell" customModule="MobikulOpencartMp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="63"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="63"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KmO-VR-tct">
+                        <rect key="frame" x="5" y="5" width="310" height="58"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bdm-HX-5RS">
+                                <rect key="frame" x="5" y="14" width="30" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="30" id="2ix-Wy-1eI"/>
+                                    <constraint firstAttribute="height" constant="30" id="Mi3-9g-4UC"/>
+                                </constraints>
+                                <state key="normal" image="unchecked.png"/>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="D4O-hU-UaI">
+                                <rect key="frame" x="45" y="10" width="227" height="38"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IYb-Fm-lZs">
+                                <rect key="frame" x="277" y="14" width="30" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="9qi-WQ-uGJ"/>
+                                    <constraint firstAttribute="width" constant="30" id="OAs-t1-yP2"/>
+                                </constraints>
+                                <state key="normal" image="ic_arrow"/>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" name="BACKGROUND_CELL"/>
+                        <constraints>
+                            <constraint firstItem="Bdm-HX-5RS" firstAttribute="leading" secondItem="KmO-VR-tct" secondAttribute="leading" constant="5" id="03Z-ch-odd"/>
+                            <constraint firstAttribute="bottom" secondItem="D4O-hU-UaI" secondAttribute="bottom" constant="10" id="6Yv-eO-ed9"/>
+                            <constraint firstItem="D4O-hU-UaI" firstAttribute="leading" secondItem="Bdm-HX-5RS" secondAttribute="trailing" constant="10" id="D9U-ux-V7d"/>
+                            <constraint firstAttribute="trailing" secondItem="IYb-Fm-lZs" secondAttribute="trailing" constant="3" id="GjU-f7-0K2"/>
+                            <constraint firstItem="IYb-Fm-lZs" firstAttribute="centerY" secondItem="Bdm-HX-5RS" secondAttribute="centerY" id="LCH-0P-RWX"/>
+                            <constraint firstItem="Bdm-HX-5RS" firstAttribute="centerY" secondItem="KmO-VR-tct" secondAttribute="centerY" id="O0f-pg-VAB"/>
+                            <constraint firstItem="D4O-hU-UaI" firstAttribute="top" secondItem="KmO-VR-tct" secondAttribute="top" constant="10" id="rEo-2r-GYs"/>
+                            <constraint firstItem="IYb-Fm-lZs" firstAttribute="leading" secondItem="D4O-hU-UaI" secondAttribute="trailing" constant="5" id="yCX-zh-hwj"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="KmO-VR-tct" secondAttribute="trailing" constant="5" id="Ngk-gS-q83"/>
+                    <constraint firstAttribute="bottom" secondItem="KmO-VR-tct" secondAttribute="bottom" id="SO6-U0-fMn"/>
+                    <constraint firstItem="KmO-VR-tct" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="dq5-ez-7Aq"/>
+                    <constraint firstItem="KmO-VR-tct" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="qpl-pb-z7h"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="childrenButton" destination="IYb-Fm-lZs" id="F4C-zC-IAS"/>
+                <outlet property="currentCategoryButton" destination="Bdm-HX-5RS" id="cZK-0p-Wuw"/>
+                <outlet property="mainView" destination="KmO-VR-tct" id="JlB-e3-wpa"/>
+                <outlet property="name" destination="D4O-hU-UaI" id="ttT-Nl-nFP"/>
+            </connections>
+            <point key="canvasLocation" x="132.80000000000001" y="146.17691154422789"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="ic_arrow" width="24" height="24"/>
+        <image name="unchecked.png" width="24" height="24"/>
+        <namedColor name="BACKGROUND_CELL">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="secondarySystemGroupedBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

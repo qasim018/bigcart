@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="ArbFONTS-URW-DIN-Arabic.ttf">
+            <string>URWDINArabic-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="74" id="KGk-i7-Jjw" customClass="DimensionCell" customModule="bigcart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="74"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="74"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CSx-mF-sIu">
+                        <rect key="frame" x="10" y="10" width="300" height="18"/>
+                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="14"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="xhh-Kg-YRJ">
+                        <rect key="frame" x="10" y="30" width="300" height="34"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="line" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="LfN-8B-IzI" customClass="MDCOutlinedTextField">
+                                <rect key="frame" x="0.0" y="0.0" width="93.5" height="26.5"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="2ga-KA-bgJ"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                <textInputTraits key="textInputTraits"/>
+                                <connections>
+                                    <action selector="lengthValChanged:" destination="KGk-i7-Jjw" eventType="editingDidEnd" id="SOE-4z-TDQ"/>
+                                </connections>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="line" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Pcj-g1-Wd7" customClass="MDCOutlinedTextField">
+                                <rect key="frame" x="103.5" y="0.0" width="93" height="26.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                <textInputTraits key="textInputTraits"/>
+                                <connections>
+                                    <action selector="widthValChanged:" destination="KGk-i7-Jjw" eventType="editingDidEnd" id="u5f-C8-wJe"/>
+                                </connections>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="line" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="YKt-mq-2Yh" customClass="MDCOutlinedTextField">
+                                <rect key="frame" x="206.5" y="0.0" width="93.5" height="26.5"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                <textInputTraits key="textInputTraits"/>
+                                <connections>
+                                    <action selector="heightValChanged:" destination="KGk-i7-Jjw" eventType="editingDidEnd" id="2vx-VI-hOJ"/>
+                                </connections>
+                            </textField>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="34" id="KJk-tb-xF1"/>
+                        </constraints>
+                    </stackView>
+                </subviews>
+                <color key="backgroundColor" name="BACKGROUND_CELL"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="xhh-Kg-YRJ" secondAttribute="bottom" constant="10" id="0dD-Bd-s3F"/>
+                    <constraint firstAttribute="trailing" secondItem="CSx-mF-sIu" secondAttribute="trailing" constant="10" id="5Xm-da-OwB"/>
+                    <constraint firstItem="CSx-mF-sIu" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="IcD-Y7-ecc"/>
+                    <constraint firstItem="xhh-Kg-YRJ" firstAttribute="top" secondItem="CSx-mF-sIu" secondAttribute="bottom" constant="2" id="New-PP-J8F"/>
+                    <constraint firstItem="xhh-Kg-YRJ" firstAttribute="leading" secondItem="CSx-mF-sIu" secondAttribute="leading" id="bsU-DB-qJb"/>
+                    <constraint firstItem="xhh-Kg-YRJ" firstAttribute="trailing" secondItem="CSx-mF-sIu" secondAttribute="trailing" id="hSb-aH-pCu"/>
+                    <constraint firstItem="CSx-mF-sIu" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="tqY-u6-VUd"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="heightValue" destination="YKt-mq-2Yh" id="jlf-TX-HrX"/>
+                <outlet property="lengthValue" destination="LfN-8B-IzI" id="2qH-o3-pC9"/>
+                <outlet property="title" destination="CSx-mF-sIu" id="QNg-Lh-h4G"/>
+                <outlet property="widthValue" destination="Pcj-g1-Wd7" id="D8o-9G-Hsq"/>
+            </connections>
+            <point key="canvasLocation" x="26" y="67"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="BACKGROUND_CELL">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

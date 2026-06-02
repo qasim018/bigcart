@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="ArbFONTS-URW-DIN-Arabic.ttf">
+            <string>URWDINArabic-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="RewardTableViewCell" rowHeight="179" id="KGk-i7-Jjw" customClass="RewardTableViewCell" customModule="bigcart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="582" height="179"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="582" height="179"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AZH-6U-YR5">
+                        <rect key="frame" x="12" y="12" width="558" height="155"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="6vH-bp-Tvs">
+                                <rect key="frame" x="10" y="10" width="73" height="17"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="509-Ye-rfN">
+                                        <rect key="frame" x="0.0" y="0.0" width="32.5" height="17"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VE9-ih-NVq">
+                                        <rect key="frame" x="40.5" y="0.0" width="32.5" height="17"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="D8n-x4-PBG">
+                                <rect key="frame" x="10" y="37" width="73" height="81"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aZT-oB-Cb4">
+                                        <rect key="frame" x="0.0" y="0.0" width="32.5" height="81"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wKk-0a-Dcj">
+                                        <rect key="frame" x="40.5" y="0.0" width="32.5" height="81"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="cWA-CP-8wW">
+                                <rect key="frame" x="10" y="128" width="73" height="17"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PMZ-51-6Gu">
+                                        <rect key="frame" x="0.0" y="0.0" width="32.5" height="17"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DeT-7p-7P0">
+                                        <rect key="frame" x="40.5" y="0.0" width="32.5" height="17"/>
+                                        <fontDescription key="fontDescription" name="URWDINArabic-Regular" family="URW DIN Arabic" pointSize="13"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" name="BACKGROUND_CELL"/>
+                        <constraints>
+                            <constraint firstItem="cWA-CP-8wW" firstAttribute="leading" secondItem="AZH-6U-YR5" secondAttribute="leading" constant="10" id="0iz-Dm-bm0"/>
+                            <constraint firstItem="6vH-bp-Tvs" firstAttribute="top" secondItem="AZH-6U-YR5" secondAttribute="top" constant="10" id="FQz-df-jM4"/>
+                            <constraint firstItem="cWA-CP-8wW" firstAttribute="top" secondItem="D8n-x4-PBG" secondAttribute="bottom" constant="10" id="FUv-sE-MTX"/>
+                            <constraint firstAttribute="bottom" secondItem="cWA-CP-8wW" secondAttribute="bottom" constant="10" id="S0e-OC-LEa"/>
+                            <constraint firstItem="D8n-x4-PBG" firstAttribute="leading" secondItem="AZH-6U-YR5" secondAttribute="leading" constant="10" id="afP-5L-yIB"/>
+                            <constraint firstItem="6vH-bp-Tvs" firstAttribute="leading" secondItem="AZH-6U-YR5" secondAttribute="leading" constant="10" id="okC-3U-E0R"/>
+                            <constraint firstItem="D8n-x4-PBG" firstAttribute="top" secondItem="6vH-bp-Tvs" secondAttribute="bottom" constant="10" id="tO7-Aa-520"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="AZH-6U-YR5" secondAttribute="bottom" constant="12" id="SCK-ay-1ls"/>
+                    <constraint firstItem="AZH-6U-YR5" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="12" id="nfX-66-bMM"/>
+                    <constraint firstItem="AZH-6U-YR5" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="12" id="vf4-Ou-C4P"/>
+                    <constraint firstAttribute="trailing" secondItem="AZH-6U-YR5" secondAttribute="trailing" constant="12" id="zW1-Ik-Qbz"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="dateLabel" destination="509-Ye-rfN" id="OMm-qU-KVa"/>
+                <outlet property="dateValue" destination="VE9-ih-NVq" id="J6d-z1-eZe"/>
+                <outlet property="descriptionLabel" destination="aZT-oB-Cb4" id="0yo-3S-O2L"/>
+                <outlet property="descriptionValue" destination="wKk-0a-Dcj" id="5oo-EL-7oN"/>
+                <outlet property="mainView" destination="AZH-6U-YR5" id="ggt-JV-Qiz"/>
+                <outlet property="pointsLabel" destination="PMZ-51-6Gu" id="akK-7U-hZd"/>
+                <outlet property="pointsValue" destination="DeT-7p-7P0" id="G1t-4k-jKF"/>
+            </connections>
+            <point key="canvasLocation" x="-106" y="6.5"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="BACKGROUND_CELL">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

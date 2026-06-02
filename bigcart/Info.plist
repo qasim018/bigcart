@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fb644651194046369</string>
+				<string>com.googleusercontent.apps.1028623665476-qp4n4h1154oqrgjrjtnl416v2ddqpege</string>
+			</array>
+		</dict>
+	</array>
+	<key>FacebookAppID</key>
+	<string>644651194046369</string>
+	<key>FacebookDisplayName</key>
+	<string>BigCart</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>ArbFONTS-URW-DIN-Arabic.otf</string>
+		<string>ArbFONTS-URW-DIN-Arabic-Medium.ttf</string>
+		<string>ArbFONTS-URW-DIN-Arabic-Light.ttf</string>
+		<string>ArbFONTS-URW-DIN-Arabic-Demi.ttf</string>
+		<string>ArbFONTS-URW-DIN-Arabic-Bold.ttf</string>
+		<string>ArbFONTS-URW-DIN-Arabic-Black.ttf</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>give bigcart access to your camera to scan your card.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Secure verification on the checkout step</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>allow bigcart to access your location for the shipment</string>
+	<key>NSLocationUsageDescription</key>
+	<string>Will you allow this app to always know your location,to get  shipment address</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Will you allow this app to always know your location,to get  shipment address</string>
+	<key>GIDClientID</key>
+	<string>1028623665476-qp4n4h1154oqrgjrjtnl416v2ddqpege.apps.googleusercontent.com</string>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>fbapi</string>
+		<string>fb-messenger-share-api</string>
+		<string>fbauth2</string>
+		<string>fbshareextension</string>
+	</array>
+	<key>FacebookClientToken</key>
+	<string>324c07f2d1074d5fca83a227531df041</string>
+</dict>
+</plist>

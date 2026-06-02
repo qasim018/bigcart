@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22154" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22130"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="ArbFONTS-URW-DIN-Arabic-Bold.ttf">
+            <string>URWDINArabic-Bold</string>
+        </array>
+        <array key="ArbFONTS-URW-DIN-Arabic-Medium.ttf">
+            <string>URWDINArabic-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="355" id="KGk-i7-Jjw" customClass="ProductTableViewCell" customModule="bigcart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="640" height="355"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="640" height="355"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="RDx-VA-MDA">
+                        <rect key="frame" x="0.0" y="8" width="640" height="45"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="dbgmndklbndbgdv" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LH5-ZI-PxJ">
+                                <rect key="frame" x="10" y="13" width="126.5" height="19.5"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Medium" family="URW DIN Arabic" pointSize="15"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zc6-0K-fo2">
+                                <rect key="frame" x="465.5" y="5" width="166.5" height="35"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="35" id="WsF-Jl-7mx"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="URWDINArabic-Bold" family="URW DIN Arabic" pointSize="15"/>
+                                <inset key="titleEdgeInsets" minX="0.0" minY="0.0" maxX="0.0" maxY="-5"/>
+                                <state key="normal" title="Button">
+                                    <color key="titleColor" name="MainColor"/>
+                                </state>
+                                <connections>
+                                    <action selector="viewAllClick:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="zw5-0g-Tqb"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" name="BACKGROUND"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="zc6-0K-fo2" secondAttribute="trailing" constant="8" id="EfL-c1-P59"/>
+                            <constraint firstItem="LH5-ZI-PxJ" firstAttribute="centerY" secondItem="RDx-VA-MDA" secondAttribute="centerY" id="GsN-aN-66h"/>
+                            <constraint firstItem="LH5-ZI-PxJ" firstAttribute="leading" secondItem="RDx-VA-MDA" secondAttribute="leading" constant="10" id="dwo-Di-dNJ"/>
+                            <constraint firstAttribute="height" constant="45" id="pFk-ns-9ej"/>
+                            <constraint firstItem="zc6-0K-fo2" firstAttribute="centerY" secondItem="RDx-VA-MDA" secondAttribute="centerY" id="ykT-uC-Ioo"/>
+                        </constraints>
+                    </view>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="YJN-pu-eBr">
+                        <rect key="frame" x="0.0" y="56" width="640" height="291"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="O5E-NF-3bB">
+                            <size key="itemSize" width="50" height="50"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                    </collectionView>
+                </subviews>
+                <color key="backgroundColor" name="BACKGROUND"/>
+                <constraints>
+                    <constraint firstItem="RDx-VA-MDA" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="6gN-vg-kE1"/>
+                    <constraint firstItem="YJN-pu-eBr" firstAttribute="top" secondItem="RDx-VA-MDA" secondAttribute="bottom" constant="3" id="6m0-e0-HAs"/>
+                    <constraint firstAttribute="trailing" secondItem="RDx-VA-MDA" secondAttribute="trailing" id="OSp-Ec-H9e"/>
+                    <constraint firstAttribute="trailing" secondItem="YJN-pu-eBr" secondAttribute="trailing" id="SvF-cU-Zug"/>
+                    <constraint firstItem="zc6-0K-fo2" firstAttribute="width" secondItem="H2p-sc-9uM" secondAttribute="width" multiplier="0.26" id="Z3f-10-Bzm"/>
+                    <constraint firstAttribute="bottom" secondItem="YJN-pu-eBr" secondAttribute="bottom" constant="8" id="aZQ-zX-mbT"/>
+                    <constraint firstItem="RDx-VA-MDA" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="8" id="pzM-mN-GxV"/>
+                    <constraint firstItem="YJN-pu-eBr" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="vCO-sw-u1b"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="newProductLabel" destination="LH5-ZI-PxJ" id="39C-1g-Pgj"/>
+                <outlet property="prodcutCollectionView" destination="YJN-pu-eBr" id="Pnk-dl-SWz"/>
+                <outlet property="viewAllbutton" destination="zc6-0K-fo2" id="SLW-b9-yvv"/>
+            </connections>
+            <point key="canvasLocation" x="-48" y="-2.2488755622188905"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="BACKGROUND">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="MainColor">
+            <color red="0.95294117647058818" green="0.73333333333333328" blue="0.15294117647058825" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

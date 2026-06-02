@@ -1,0 +1,2151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "082728EC-88E6-4E19-8122-F52A3361E94C"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "795F1B78-32F7-4330-A93C-5B457EEFA6AE"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/NetworkManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "94"
+            endingLineNumber = "94"
+            landmarkName = "callingHttpRequest(params:apiname:cuurentView:requestType:includeHost:taskCallback:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "361ED732-6E73-4DF5-80EE-DB9AA3F4EEC6"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/NetworkManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "87"
+            endingLineNumber = "87"
+            landmarkName = "callingHttpRequest(params:apiname:cuurentView:requestType:includeHost:taskCallback:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "361ED732-6E73-4DF5-80EE-DB9AA3F4EEC6 - 90dd1555e49f6d91"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Alamofire.DataResponse&lt;Any&gt;) -&gt; () in bigcart.NetworkManager.callingHttpRequest(params: Swift.Dictionary&lt;Swift.String, Any&gt;, apiname: Swift.String, cuurentView: __C.UIViewController, requestType: Alamofire.HTTPMethod, includeHost: Swift.Bool, taskCallback: (Swift.Int, Swift.Optional&lt;Swift.AnyObject&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/NetworkManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "81"
+                  endingLineNumber = "81"
+                  offsetFromSymbolStart = "520">
+               </Location>
+               <Location
+                  uuid = "361ED732-6E73-4DF5-80EE-DB9AA3F4EEC6 - 90dd1555e49f6d91"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Alamofire.DataResponse&lt;Any&gt;) -&gt; () in bigcart.NetworkManager.callingHttpRequest(params: Swift.Dictionary&lt;Swift.String, Any&gt;, apiname: Swift.String, cuurentView: __C.UIViewController, requestType: Alamofire.HTTPMethod, includeHost: Swift.Bool, taskCallback: (Swift.Int, Swift.Optional&lt;Swift.AnyObject&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/NetworkManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "81"
+                  endingLineNumber = "81"
+                  offsetFromSymbolStart = "596">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "69203615-6EC4-4D22-98B3-6E91CDAE57B2"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Search/SearchSuggestion.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "538"
+            endingLineNumber = "538"
+            landmarkName = "openCameraAction()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "69203615-6EC4-4D22-98B3-6E91CDAE57B2 - 687d5bfac0602908"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.SearchSuggestion.openCameraAction() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "535"
+                  endingLineNumber = "535"
+                  offsetFromSymbolStart = "712">
+               </Location>
+               <Location
+                  uuid = "69203615-6EC4-4D22-98B3-6E91CDAE57B2 - aa5d9128e0c0b64b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (__C.UIAlertAction) -&gt; () in bigcart.SearchSuggestion.openCameraAction() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "535"
+                  endingLineNumber = "535"
+                  offsetFromSymbolStart = "516">
+               </Location>
+               <Location
+                  uuid = "69203615-6EC4-4D22-98B3-6E91CDAE57B2 - aa5d9128e0c0b64b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (__C.UIAlertAction) -&gt; () in bigcart.SearchSuggestion.openCameraAction() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "535"
+                  endingLineNumber = "535"
+                  offsetFromSymbolStart = "529">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2ABF89DF-50A8-44EA-B83C-338B3538DF40"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/CustomerLogin.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "423"
+            endingLineNumber = "423"
+            landmarkName = "dismissController(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "2ABF89DF-50A8-44EA-B83C-338B3538DF40 - 326c1c953229b680"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CustomerLogin.dismissController(__C.UIButton) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/CustomerLogin.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "426"
+                  endingLineNumber = "426"
+                  offsetFromSymbolStart = "28">
+               </Location>
+               <Location
+                  uuid = "2ABF89DF-50A8-44EA-B83C-338B3538DF40 - 326c1c953229b680"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CustomerLogin.dismissController(__C.UIButton) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/CustomerLogin.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "426"
+                  endingLineNumber = "426"
+                  offsetFromSymbolStart = "20">
+               </Location>
+               <Location
+                  uuid = "2ABF89DF-50A8-44EA-B83C-338B3538DF40 - b656b0c824fffbf8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CustomerLogin.dismissController(__C.UIButton) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/CustomerLogin.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "426"
+                  endingLineNumber = "426"
+                  offsetFromSymbolStart = "20">
+               </Location>
+               <Location
+                  uuid = "2ABF89DF-50A8-44EA-B83C-338B3538DF40 - b656b0c824fffbf8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CustomerLogin.dismissController(__C.UIButton) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/CustomerLogin.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "426"
+                  endingLineNumber = "426"
+                  offsetFromSymbolStart = "28">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "B7729094-1ED9-4FC8-B762-61285462C08D"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "119"
+            endingLineNumber = "119"
+            landmarkName = "getJSONDatafromDatabase(ApiName:taskCallback:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8D7E123E-1EF0-4F2C-B852-51CFF251421D"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "115"
+            endingLineNumber = "115"
+            landmarkName = "getJSONDatafromDatabase(ApiName:taskCallback:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "19A4BA03-B263-4526-A987-2B7202626033"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "112"
+            endingLineNumber = "112"
+            landmarkName = "getJSONDatafromDatabase(ApiName:taskCallback:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "19A4BA03-B263-4526-A987-2B7202626033 - 1159f37224824abb"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.getJSONDatafromDatabase(ApiName: Swift.String, taskCallback: (Swift.Bool, Swift.Optional&lt;bigcart.JSON&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "112"
+                  endingLineNumber = "112"
+                  offsetFromSymbolStart = "192">
+               </Location>
+               <Location
+                  uuid = "19A4BA03-B263-4526-A987-2B7202626033 - 56e31b60e78fda57"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.getJSONDatafromDatabase(ApiName: Swift.String, taskCallback: (Swift.Bool, Swift.Optional&lt;bigcart.JSON&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "113"
+                  endingLineNumber = "113"
+                  offsetFromSymbolStart = "56">
+               </Location>
+               <Location
+                  uuid = "19A4BA03-B263-4526-A987-2B7202626033 - 1159f37224824abb"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.getJSONDatafromDatabase(ApiName: Swift.String, taskCallback: (Swift.Bool, Swift.Optional&lt;bigcart.JSON&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "112"
+                  endingLineNumber = "112"
+                  offsetFromSymbolStart = "252">
+               </Location>
+               <Location
+                  uuid = "19A4BA03-B263-4526-A987-2B7202626033 - 56e31b60e78fda57"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.getJSONDatafromDatabase(ApiName: Swift.String, taskCallback: (Swift.Bool, Swift.Optional&lt;bigcart.JSON&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "113"
+                  endingLineNumber = "113"
+                  offsetFromSymbolStart = "115">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "6257D82E-542C-4570-9450-804D22F3CAA7"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "113"
+            endingLineNumber = "113"
+            landmarkName = "getJSONDatafromDatabase(ApiName:taskCallback:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8739A377-2504-41F0-A911-314AE3712B91"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "114"
+            endingLineNumber = "114"
+            landmarkName = "getJSONDatafromDatabase(ApiName:taskCallback:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "963C1E23-E330-4692-B767-C995F48F9679"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "116"
+            endingLineNumber = "116"
+            landmarkName = "getJSONDatafromDatabase(ApiName:taskCallback:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "72"
+            endingLineNumber = "72"
+            landmarkName = "convertToDictionary(hashKey:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9 - eb25dd13a1b6dfee"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "72"
+                  endingLineNumber = "72"
+                  offsetFromSymbolStart = "112">
+               </Location>
+               <Location
+                  uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9 - 4de1e7b60d95943"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "264">
+               </Location>
+               <Location
+                  uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9 - eb25dd13a1b6dfee"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "72"
+                  endingLineNumber = "72"
+                  offsetFromSymbolStart = "125">
+               </Location>
+               <Location
+                  uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9 - 4de1e7b60d95943"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "193">
+               </Location>
+               <Location
+                  uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9 - 18125004fbddd186"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "72"
+                  endingLineNumber = "72"
+                  offsetFromSymbolStart = "112">
+               </Location>
+               <Location
+                  uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9 - f7e9936c3ab2509b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "264">
+               </Location>
+               <Location
+                  uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9 - 18125004fbddd186"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "72"
+                  endingLineNumber = "72"
+                  offsetFromSymbolStart = "125">
+               </Location>
+               <Location
+                  uuid = "4D4D530D-9B9D-499F-8B18-49F5973728B9 - f7e9936c3ab2509b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "193">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "420741C2-8D51-460B-902E-497C4828EAEC"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "69"
+            endingLineNumber = "69"
+            landmarkName = "convertToDictionary(hashKey:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "420741C2-8D51-460B-902E-497C4828EAEC - eb25dd13a1b6df4d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "69"
+                  endingLineNumber = "69"
+                  offsetFromSymbolStart = "91">
+               </Location>
+               <Location
+                  uuid = "420741C2-8D51-460B-902E-497C4828EAEC - eb25dd13a1b6df4d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "69"
+                  endingLineNumber = "69"
+                  offsetFromSymbolStart = "104">
+               </Location>
+               <Location
+                  uuid = "420741C2-8D51-460B-902E-497C4828EAEC - 18125004fbddd1e5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "69"
+                  endingLineNumber = "69"
+                  offsetFromSymbolStart = "104">
+               </Location>
+               <Location
+                  uuid = "420741C2-8D51-460B-902E-497C4828EAEC - 18125004fbddd1e5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "69"
+                  endingLineNumber = "69"
+                  offsetFromSymbolStart = "91">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2D10E074-979C-4780-ABEC-EBEE3FCE806E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "73"
+            endingLineNumber = "73"
+            landmarkName = "convertToDictionary(hashKey:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "2D10E074-979C-4780-ABEC-EBEE3FCE806E - 4de1e7b60d95943"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "193">
+               </Location>
+               <Location
+                  uuid = "2D10E074-979C-4780-ABEC-EBEE3FCE806E - 4de1e7b60d95943"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "264">
+               </Location>
+               <Location
+                  uuid = "2D10E074-979C-4780-ABEC-EBEE3FCE806E - f7e9936c3ab2509b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "264">
+               </Location>
+               <Location
+                  uuid = "2D10E074-979C-4780-ABEC-EBEE3FCE806E - f7e9936c3ab2509b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "193">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9AFD5DFB-0F7D-4E0D-99EB-0A6392161389"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "74"
+            endingLineNumber = "74"
+            landmarkName = "convertToDictionary(hashKey:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "9AFD5DFB-0F7D-4E0D-99EB-0A6392161389 - 4de1e7b60d95962"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "74"
+                  endingLineNumber = "74"
+                  offsetFromSymbolStart = "435">
+               </Location>
+               <Location
+                  uuid = "9AFD5DFB-0F7D-4E0D-99EB-0A6392161389 - 4de1e7b60d95962"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "74"
+                  endingLineNumber = "74"
+                  offsetFromSymbolStart = "556">
+               </Location>
+               <Location
+                  uuid = "9AFD5DFB-0F7D-4E0D-99EB-0A6392161389 - f7e9936c3ab250ba"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "74"
+                  endingLineNumber = "74"
+                  offsetFromSymbolStart = "556">
+               </Location>
+               <Location
+                  uuid = "9AFD5DFB-0F7D-4E0D-99EB-0A6392161389 - f7e9936c3ab250ba"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "74"
+                  endingLineNumber = "74"
+                  offsetFromSymbolStart = "435">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "6F5FF1AB-2EBD-4B90-B145-43296BD938A8"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "76"
+            endingLineNumber = "76"
+            landmarkName = "convertToDictionary(hashKey:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "6F5FF1AB-2EBD-4B90-B145-43296BD938A8 - 4de1e7b60d95ac7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "77"
+                  endingLineNumber = "77"
+                  offsetFromSymbolStart = "978">
+               </Location>
+               <Location
+                  uuid = "6F5FF1AB-2EBD-4B90-B145-43296BD938A8 - 4de1e7b60d95ac7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "77"
+                  endingLineNumber = "77"
+                  offsetFromSymbolStart = "1148">
+               </Location>
+               <Location
+                  uuid = "6F5FF1AB-2EBD-4B90-B145-43296BD938A8 - f7e9936c3ab2501f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "77"
+                  endingLineNumber = "77"
+                  offsetFromSymbolStart = "1148">
+               </Location>
+               <Location
+                  uuid = "6F5FF1AB-2EBD-4B90-B145-43296BD938A8 - f7e9936c3ab2501f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "77"
+                  endingLineNumber = "77"
+                  offsetFromSymbolStart = "978">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4611A1F5-6561-4C7A-8373-72BAC8BF2CD9"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Realm DB/DBManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "75"
+            endingLineNumber = "75"
+            landmarkName = "convertToDictionary(hashKey:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "4611A1F5-6561-4C7A-8373-72BAC8BF2CD9 - 4de1e7b60d95a81"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "75"
+                  endingLineNumber = "75"
+                  offsetFromSymbolStart = "735">
+               </Location>
+               <Location
+                  uuid = "4611A1F5-6561-4C7A-8373-72BAC8BF2CD9 - 4de1e7b60d95a81"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "75"
+                  endingLineNumber = "75"
+                  offsetFromSymbolStart = "892">
+               </Location>
+               <Location
+                  uuid = "4611A1F5-6561-4C7A-8373-72BAC8BF2CD9 - f7e9936c3ab250d9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "75"
+                  endingLineNumber = "75"
+                  offsetFromSymbolStart = "892">
+               </Location>
+               <Location
+                  uuid = "4611A1F5-6561-4C7A-8373-72BAC8BF2CD9 - f7e9936c3ab250d9"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 () -&gt; () in bigcart.DBManager.convertToDictionary(hashKey: Swift.String) -&gt; Swift.Optional&lt;Swift.Dictionary&lt;Swift.String, Any&gt;&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Realm%20DB/DBManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "75"
+                  endingLineNumber = "75"
+                  offsetFromSymbolStart = "735">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "992BE008-ABB5-4DFD-A298-8A55E7219665"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/NetworkManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "237"
+            endingLineNumber = "237"
+            landmarkName = "removePreviousNetworkCall()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "992BE008-ABB5-4DFD-A298-8A55E7219665 - f33b14534ffc0660"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.NetworkManager.removePreviousNetworkCall() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/NetworkManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "232"
+                  endingLineNumber = "232"
+                  offsetFromSymbolStart = "240">
+               </Location>
+               <Location
+                  uuid = "992BE008-ABB5-4DFD-A298-8A55E7219665 - 937fccb03d2e7082"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Sendable (Swift.Array&lt;__C.NSURLSessionDataTask&gt;, Swift.Array&lt;__C.NSURLSessionUploadTask&gt;, Swift.Array&lt;__C.NSURLSessionDownloadTask&gt;) -&gt; () in bigcart.NetworkManager.removePreviousNetworkCall() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/NetworkManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "234"
+                  endingLineNumber = "234"
+                  offsetFromSymbolStart = "68">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A1E76A1F-3AB4-478D-90E5-88E7AE76E639"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Search/SearchSuggestion.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "164"
+            endingLineNumber = "164"
+            landmarkName = "callingHttppApi()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "A1E76A1F-3AB4-478D-90E5-88E7AE76E639 - bd533d578d1825bc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Int, Swift.Optional&lt;Swift.AnyObject&gt;) -&gt; () in bigcart.SearchSuggestion.callingHttppApi() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "161"
+                  endingLineNumber = "161"
+                  offsetFromSymbolStart = "648">
+               </Location>
+               <Location
+                  uuid = "A1E76A1F-3AB4-478D-90E5-88E7AE76E639 - b60117e0883e0860"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.SearchSuggestion.callingHttppApi() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "165"
+                  endingLineNumber = "165"
+                  offsetFromSymbolStart = "416">
+               </Location>
+               <Location
+                  uuid = "A1E76A1F-3AB4-478D-90E5-88E7AE76E639 - b60117e0883e0860"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.SearchSuggestion.callingHttppApi() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "165"
+                  endingLineNumber = "165"
+                  offsetFromSymbolStart = "327">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D3BACC2B-BC75-426D-8584-2368965E23D8"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Search/SearchSuggestion.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "165"
+            endingLineNumber = "165"
+            landmarkName = "callingHttppApi()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "D3BACC2B-BC75-426D-8584-2368965E23D8 - bd533d578d1825dd"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Int, Swift.Optional&lt;Swift.AnyObject&gt;) -&gt; () in bigcart.SearchSuggestion.callingHttppApi() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "162"
+                  endingLineNumber = "162"
+                  offsetFromSymbolStart = "984">
+               </Location>
+               <Location
+                  uuid = "D3BACC2B-BC75-426D-8584-2368965E23D8 - b60117e0883e0860"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.SearchSuggestion.callingHttppApi() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "165"
+                  endingLineNumber = "165"
+                  offsetFromSymbolStart = "416">
+               </Location>
+               <Location
+                  uuid = "D3BACC2B-BC75-426D-8584-2368965E23D8 - b60117e0883e0860"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.SearchSuggestion.callingHttppApi() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Search/SearchSuggestion.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "165"
+                  endingLineNumber = "165"
+                  offsetFromSymbolStart = "327">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "75715687-1A3F-4DD1-A4CF-8A6BEA2BF938"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Order Info/OrderInfo.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "244"
+            endingLineNumber = "244"
+            landmarkName = "tableView(_:cellForRowAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1945358B-BF5C-4FD5-B8F3-C10FA34A7BA0"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Add Edit Address/AddNewAddress.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "155"
+            endingLineNumber = "155"
+            landmarkName = "gpsClick(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "1945358B-BF5C-4FD5-B8F3-C10FA34A7BA0 - a59cdc0c99868537"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AddNewAddress.gpsClick(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Add%20Edit%20Address/AddNewAddress.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "126"
+                  endingLineNumber = "126"
+                  offsetFromSymbolStart = "244">
+               </Location>
+               <Location
+                  uuid = "1945358B-BF5C-4FD5-B8F3-C10FA34A7BA0 - a59cdc0c99868575"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AddNewAddress.gpsClick(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Add%20Edit%20Address/AddNewAddress.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "128"
+                  endingLineNumber = "128"
+                  offsetFromSymbolStart = "244">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "15CAD349-7AC1-481C-9D0D-3FB8E7FC2220"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Add Edit Address/AddNewAddress.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "159"
+            endingLineNumber = "159"
+            landmarkName = "gpsClick(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "15CAD349-7AC1-481C-9D0D-3FB8E7FC2220 - a59cdc0c99868b44"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AddNewAddress.gpsClick(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Add%20Edit%20Address/AddNewAddress.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "145"
+                  endingLineNumber = "145"
+                  offsetFromSymbolStart = "272">
+               </Location>
+               <Location
+                  uuid = "15CAD349-7AC1-481C-9D0D-3FB8E7FC2220 - a59cdc0c998684d0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AddNewAddress.gpsClick(__C.UIBarButtonItem) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Add%20Edit%20Address/AddNewAddress.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "133"
+                  endingLineNumber = "133"
+                  offsetFromSymbolStart = "264">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D9E4EA4E-3EC3-4619-8BA4-CA71F9095487"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "bigcart/Added/googleMapsVC/googleMapsVC+extentions.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "101"
+            endingLineNumber = "101"
+            landmarkName = "centerMapOnLocation(location:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "D9E4EA4E-3EC3-4619-8BA4-CA71F9095487 - b7ff17052b2523d4"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.googleMapsVC.centerMapOnLocation(location: __C.CLLocation) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/bigcart/Added/googleMapsVC/googleMapsVC+extentions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "101"
+                  endingLineNumber = "101"
+                  offsetFromSymbolStart = "550">
+               </Location>
+               <Location
+                  uuid = "D9E4EA4E-3EC3-4619-8BA4-CA71F9095487 - 38e8c90bd3064fac"
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in bigcart.googleMapsVC.centerMapOnLocation(location: __C.CLLocation) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/bigcart/Added/googleMapsVC/googleMapsVC+extentions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "102"
+                  endingLineNumber = "102"
+                  offsetFromSymbolStart = "20">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "12AF227C-DA05-48C8-8CFB-726A8D4E4676"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "bigcart/Added/googleMapsVC/googleMapsVC+extentions.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "78"
+            endingLineNumber = "78"
+            landmarkName = "locationManager(_:didUpdateLocations:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "12AF227C-DA05-48C8-8CFB-726A8D4E4676 - b26d18e1adc26213"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.googleMapsVC.locationManager(_: __C.CLLocationManager, didUpdateLocations: Swift.Array&lt;__C.CLLocation&gt;) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/bigcart/Added/googleMapsVC/googleMapsVC+extentions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "79"
+                  endingLineNumber = "79"
+                  offsetFromSymbolStart = "276">
+               </Location>
+               <Location
+                  uuid = "12AF227C-DA05-48C8-8CFB-726A8D4E4676 - b26d18e1adc26213"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.googleMapsVC.locationManager(_: __C.CLLocationManager, didUpdateLocations: Swift.Array&lt;__C.CLLocation&gt;) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/bigcart/Added/googleMapsVC/googleMapsVC+extentions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "79"
+                  endingLineNumber = "79"
+                  offsetFromSymbolStart = "268">
+               </Location>
+               <Location
+                  uuid = "12AF227C-DA05-48C8-8CFB-726A8D4E4676 - 79b934da333498bb"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.googleMapsVC.locationManager(_: __C.CLLocationManager, didUpdateLocations: Swift.Array&lt;__C.CLLocation&gt;) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/bigcart/Added/googleMapsVC/googleMapsVC+extentions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "79"
+                  endingLineNumber = "79"
+                  offsetFromSymbolStart = "276">
+               </Location>
+               <Location
+                  uuid = "12AF227C-DA05-48C8-8CFB-726A8D4E4676 - 79b934da333498bb"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.googleMapsVC.locationManager(_: __C.CLLocationManager, didUpdateLocations: Swift.Array&lt;__C.CLLocation&gt;) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/bigcart/Added/googleMapsVC/googleMapsVC+extentions.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "79"
+                  endingLineNumber = "79"
+                  offsetFromSymbolStart = "268">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "DB009887-9EBB-4B90-92F2-C1A5098050B1"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "bigcart/Added/productColors/productColorsCell.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "5"
+            endingLineNumber = "5"
+            landmarkName = "unknown"
+            landmarkType = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "043C7077-B520-4213-8CBB-DCBE8380304F"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Catalog product/CatalogProduct.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1354"
+            endingLineNumber = "1354"
+            landmarkName = "setUpCustomOptions()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "043C7077-B520-4213-8CBB-DCBE8380304F - 31bfa12a99107505"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CatalogProduct.setUpCustomOptions() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1161"
+                  endingLineNumber = "1161"
+                  offsetFromSymbolStart = "11832">
+               </Location>
+               <Location
+                  uuid = "043C7077-B520-4213-8CBB-DCBE8380304F - 31bfa12a99107505"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CatalogProduct.setUpCustomOptions() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1161"
+                  endingLineNumber = "1161"
+                  offsetFromSymbolStart = "11630">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "CE48FA1A-08FF-4C52-84CA-DE91D0B7E7D0"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "210"
+            endingLineNumber = "210"
+            landmarkName = "messaging(_:didRefreshRegistrationToken:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "CE48FA1A-08FF-4C52-84CA-DE91D0B7E7D0 - 1d3b4b840d58fea1"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AppDelegate.messaging(_: __C.FIRMessaging, didRefreshRegistrationToken: Swift.String) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "208"
+                  endingLineNumber = "208"
+                  offsetFromSymbolStart = "860">
+               </Location>
+               <Location
+                  uuid = "CE48FA1A-08FF-4C52-84CA-DE91D0B7E7D0 - 1d3b4b840d58fe80"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AppDelegate.messaging(_: __C.FIRMessaging, didRefreshRegistrationToken: Swift.String) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "209"
+                  endingLineNumber = "209"
+                  offsetFromSymbolStart = "154">
+               </Location>
+               <Location
+                  uuid = "CE48FA1A-08FF-4C52-84CA-DE91D0B7E7D0 - 1d3b4b840d58fe80"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AppDelegate.messaging(_: __C.FIRMessaging, didRefreshRegistrationToken: Swift.String) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "209"
+                  endingLineNumber = "209"
+                  offsetFromSymbolStart = "120">
+               </Location>
+               <Location
+                  uuid = "CE48FA1A-08FF-4C52-84CA-DE91D0B7E7D0 - 1d3b4b840d58fee3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AppDelegate.messaging(_: __C.FIRMessaging, didRefreshRegistrationToken: Swift.String) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "210"
+                  endingLineNumber = "210"
+                  offsetFromSymbolStart = "444">
+               </Location>
+               <Location
+                  uuid = "CE48FA1A-08FF-4C52-84CA-DE91D0B7E7D0 - 1d3b4b840d58fec2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AppDelegate.messaging(_: __C.FIRMessaging, didRefreshRegistrationToken: Swift.String) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "211"
+                  endingLineNumber = "211"
+                  offsetFromSymbolStart = "154">
+               </Location>
+               <Location
+                  uuid = "CE48FA1A-08FF-4C52-84CA-DE91D0B7E7D0 - 1d3b4b840d58fec2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.AppDelegate.messaging(_: __C.FIRMessaging, didRefreshRegistrationToken: Swift.String) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/AppDelegate.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "211"
+                  endingLineNumber = "211"
+                  offsetFromSymbolStart = "120">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "78E812D5-09D7-4692-9575-34CD4EF1D69B"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/ViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "471"
+            endingLineNumber = "471"
+            landmarkName = "loginRequest()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5D30E7BC-D875-45DB-A3AC-E9227C55416D"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/ViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "470"
+            endingLineNumber = "470"
+            landmarkName = "loginRequest()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "EB0E3FC1-F24B-431D-9F9A-99C28472B59B"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/HomeModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "101"
+            endingLineNumber = "101"
+            landmarkName = "init?(data:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "EB0E3FC1-F24B-431D-9F9A-99C28472B59B - 9e59018a4da23f38"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "46"
+                  endingLineNumber = "46"
+                  offsetFromSymbolStart = "1555">
+               </Location>
+               <Location
+                  uuid = "EB0E3FC1-F24B-431D-9F9A-99C28472B59B - 7a7615900e87d8b3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (bigcart.JSON) -&gt; bigcart.BannerData in bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "67">
+               </Location>
+               <Location
+                  uuid = "EB0E3FC1-F24B-431D-9F9A-99C28472B59B - 9e59018a4da23f5f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "1555">
+               </Location>
+               <Location
+                  uuid = "EB0E3FC1-F24B-431D-9F9A-99C28472B59B - 7a7615900e87d892"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (bigcart.JSON) -&gt; bigcart.BannerData in bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "48"
+                  endingLineNumber = "48"
+                  offsetFromSymbolStart = "67">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "78F701C1-8BAC-41F9-9172-730A147C5988"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/HomeModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "454"
+            endingLineNumber = "454"
+            landmarkName = "init?(data:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "78F701C1-8BAC-41F9-9172-730A147C5988 - ea819a5e2839c2c3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #12 (bigcart.JSON) -&gt; bigcart.HomeModal.HomeModelSequence in bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "136"
+                  endingLineNumber = "136"
+                  offsetFromSymbolStart = "135">
+               </Location>
+               <Location
+                  uuid = "78F701C1-8BAC-41F9-9172-730A147C5988 - ea819a5e2839c501"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #12 (bigcart.JSON) -&gt; bigcart.HomeModal.HomeModelSequence in bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "138"
+                  endingLineNumber = "138"
+                  offsetFromSymbolStart = "135">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "8E0FC7A6-23E7-4DB6-8B0A-A7EF6E18B65D"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/HomeModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "457"
+            endingLineNumber = "457"
+            landmarkName = "init?(data:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "8E0FC7A6-23E7-4DB6-8B0A-A7EF6E18B65D - ea819a5e2839c54f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #12 (bigcart.JSON) -&gt; bigcart.HomeModal.HomeModelSequence in bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "140"
+                  endingLineNumber = "140"
+                  offsetFromSymbolStart = "244">
+               </Location>
+               <Location
+                  uuid = "8E0FC7A6-23E7-4DB6-8B0A-A7EF6E18B65D - ea819a5e2839c5aa"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #12 (bigcart.JSON) -&gt; bigcart.HomeModal.HomeModelSequence in bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "143"
+                  endingLineNumber = "143"
+                  offsetFromSymbolStart = "236">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "DAA7E8C7-5016-48BF-8128-ECAA9F9A2B65"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/Cells/BannerTableViewCell.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "87"
+            endingLineNumber = "87"
+            landmarkName = "collectionView(_:layout:sizeForItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "F89EE37E-AB50-4EFB-80E4-7758EB8A7A1A"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/HomeModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "35"
+            endingLineNumber = "35"
+            landmarkName = "HomeModal"
+            landmarkType = "3">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "27FA27D7-802B-491D-87C8-D0A08AC2C4F8"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/HomeModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "243"
+            endingLineNumber = "243"
+            landmarkName = "init?(data:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "27FA27D7-802B-491D-87C8-D0A08AC2C4F8 - 9e59018a4da22893"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "227"
+                  endingLineNumber = "227"
+                  offsetFromSymbolStart = "12919">
+               </Location>
+               <Location
+                  uuid = "27FA27D7-802B-491D-87C8-D0A08AC2C4F8 - d3270a70df913560"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #22 (bigcart.JSON) -&gt; bigcart.Products in bigcart.HomeModal.init(data: bigcart.JSON) -&gt; Swift.Optional&lt;bigcart.HomeModal&gt;"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Home%20Controller/HomeModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "228"
+                  endingLineNumber = "228"
+                  offsetFromSymbolStart = "53">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "166AF0B9-88B5-4318-940B-7900326E1164"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Catalog product/CatalogProduct.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "349"
+            endingLineNumber = "349"
+            landmarkName = "showOffersPopUp(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "166AF0B9-88B5-4318-940B-7900326E1164 - b72e2e7c5500373a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CatalogProduct.showOffersPopUp(__C.UIButton) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "356"
+                  endingLineNumber = "356"
+                  offsetFromSymbolStart = "100">
+               </Location>
+               <Location
+                  uuid = "166AF0B9-88B5-4318-940B-7900326E1164 - b72e2e7c550030d5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CatalogProduct.showOffersPopUp(__C.UIButton) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "357"
+                  endingLineNumber = "357"
+                  offsetFromSymbolStart = "100">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "39C79026-AD65-4C84-AE31-75FF73D76E9F"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Catalog product/CatalogProduct.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1508"
+            endingLineNumber = "1508"
+            landmarkName = "setUpCustomOptions()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "39C79026-AD65-4C84-AE31-75FF73D76E9F - 31bfa12a991098fe"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CatalogProduct.setUpCustomOptions() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1492"
+                  endingLineNumber = "1492"
+                  offsetFromSymbolStart = "31897">
+               </Location>
+               <Location
+                  uuid = "39C79026-AD65-4C84-AE31-75FF73D76E9F - 31bfa12a991098fe"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CatalogProduct.setUpCustomOptions() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1492"
+                  endingLineNumber = "1492"
+                  offsetFromSymbolStart = "26272">
+               </Location>
+               <Location
+                  uuid = "39C79026-AD65-4C84-AE31-75FF73D76E9F - 31bfa12a991098fe"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CatalogProduct.setUpCustomOptions() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1492"
+                  endingLineNumber = "1492"
+                  offsetFromSymbolStart = "27536">
+               </Location>
+               <Location
+                  uuid = "39C79026-AD65-4C84-AE31-75FF73D76E9F - 31bfa12a991098fe"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.CatalogProduct.setUpCustomOptions() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "1492"
+                  endingLineNumber = "1492"
+                  offsetFromSymbolStart = "33341">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "985ED105-4FC0-4EDE-BCD0-58304C49F1B1"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "bigcart/Added/additionalLoginScreen/additionalLoginScreen.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "82"
+            endingLineNumber = "82"
+            landmarkName = "googleLogin(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "985ED105-4FC0-4EDE-BCD0-58304C49F1B1 - 197eaafbbbfa77c8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.additionalLoginScreen.googleLogin(__C.UIButton) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/bigcart/Added/additionalLoginScreen/additionalLoginScreen.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "82"
+                  endingLineNumber = "82"
+                  offsetFromSymbolStart = "88">
+               </Location>
+               <Location
+                  uuid = "985ED105-4FC0-4EDE-BCD0-58304C49F1B1 - 197eaafbbbfa77c8"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "bigcart.additionalLoginScreen.googleLogin(__C.UIButton) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/bigcart/Added/additionalLoginScreen/additionalLoginScreen.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "82"
+                  endingLineNumber = "82"
+                  offsetFromSymbolStart = "65">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "E312F7C4-734F-4B33-9BC2-7C9EA0FDA234"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Catalog product/CatalogProduct.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "633"
+            endingLineNumber = "633"
+            landmarkName = "callingHttppApi()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "E312F7C4-734F-4B33-9BC2-7C9EA0FDA234 - dfeeacd71d16035a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #4 (Swift.Int, Swift.Optional&lt;Swift.AnyObject&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in bigcart.CatalogProduct.callingHttppApi() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "640"
+                  endingLineNumber = "640"
+                  offsetFromSymbolStart = "324">
+               </Location>
+               <Location
+                  uuid = "E312F7C4-734F-4B33-9BC2-7C9EA0FDA234 - dfeeacd71d16031c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #4 (Swift.Int, Swift.Optional&lt;Swift.AnyObject&gt;) -&gt; () in closure #1 @Swift.MainActor () -&gt; () in bigcart.CatalogProduct.callingHttppApi() -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Documents/bigcart/MobikulOpencartMp/Catalog%20product/CatalogProduct.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "642"
+                  endingLineNumber = "642"
+                  offsetFromSymbolStart = "140">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A0D27437-6F18-41EC-B30E-D61C135E0C64"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Catalog product/CatalogProduct.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "648"
+            endingLineNumber = "648"
+            landmarkName = "callingHttppApi()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D0CBE3BD-07A3-43EA-BA4D-73A39E212010"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/Cells/ProductTableViewCell.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "143"
+            endingLineNumber = "143"
+            landmarkName = "collectionView(_:cellForItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "0A2C42BC-4C35-4DDB-9724-1EF2062B8A36"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Home Controller/Cells/ProductTableViewCell.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "142"
+            endingLineNumber = "142"
+            landmarkName = "collectionView(_:cellForItemAt:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "3FABCD7D-D820-4969-B29B-15839CD3BA55"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "bigcart/Added/SwiftUI/Checkout/TabbyCheckout.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "34"
+            endingLineNumber = "34"
+            landmarkName = "configure(forPayment:completion:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9D9E11C9-9D87-4732-A2FF-F807AC5E42BD"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "bigcart/Added/SwiftUI/Network/Api.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "78"
+            endingLineNumber = "78"
+            landmarkName = "createSession(payload:apiKey:env:completed:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "77F9A624-4FCA-47AF-9421-8FA3E5D4AA1B"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Checkout/PaymentExtentions/orderReview+tabby.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "91"
+            endingLineNumber = "91"
+            landmarkName = "tabbyIntegration(postalCode:city:itemsCount:cardId:clientEmail:clientPhone:clientName:totalAmount:address:allItemsString:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "77F9A624-4FCA-47AF-9421-8FA3E5D4AA1B - 62f2e64e38ec6141"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Result&lt;(status: bigcart.PaymentStatus, sessionId: Swift.String, paymentId: Swift.String, tabbyProductTypes: Swift.Array&lt;bigcart.TabbyProductType&gt;, rejectionReson: Swift.Optional&lt;Swift.String&gt;), bigcart.CheckoutError&gt;) -&gt; () in bigcart.OrderReview.tabbyIntegration(postalCode: Swift.String, city: Swift.String, itemsCount: Swift.Int, cardId: Swift.String, clientEmail: Swift.String, clientPhone: Swift.String, clientName: Swift.String, totalAmount: Swift.Double, address: Swift.String, allItemsString: Swift.Array&lt;Swift.String&gt;) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Checkout/PaymentExtentions/orderReview+tabby.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "94"
+                  endingLineNumber = "94"
+                  offsetFromSymbolStart = "1728">
+               </Location>
+               <Location
+                  uuid = "77F9A624-4FCA-47AF-9421-8FA3E5D4AA1B - 62f2e64e38ec6141"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Result&lt;(status: bigcart.PaymentStatus, sessionId: Swift.String, paymentId: Swift.String, tabbyProductTypes: Swift.Array&lt;bigcart.TabbyProductType&gt;, rejectionReson: Swift.Optional&lt;Swift.String&gt;), bigcart.CheckoutError&gt;) -&gt; () in bigcart.OrderReview.tabbyIntegration(postalCode: Swift.String, city: Swift.String, itemsCount: Swift.Int, cardId: Swift.String, clientEmail: Swift.String, clientPhone: Swift.String, clientName: Swift.String, totalAmount: Swift.Double, address: Swift.String, allItemsString: Swift.Array&lt;Swift.String&gt;) -&gt; ()"
+                  moduleName = "bigcart"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/user/Desktop/bigcart1/MobikulOpencartMp/Checkout/PaymentExtentions/orderReview+tabby.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "94"
+                  endingLineNumber = "94"
+                  offsetFromSymbolStart = "2004">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "01BA0EFF-8137-466D-BEA0-2342F1554628"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Checkout/PaymentExtentions/orderReview+tabby.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "90"
+            endingLineNumber = "90"
+            landmarkName = "tabbyIntegration(postalCode:city:itemsCount:cardId:clientEmail:clientPhone:clientName:totalAmount:address:allItemsString:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C0F6F49C-7BAB-40F1-A90C-DFF1B19DFD92"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "MobikulOpencartMp/Checkout/OrderReview.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "379"
+            endingLineNumber = "379"
+            landmarkName = "doFurtherProcessingWithresult(data:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

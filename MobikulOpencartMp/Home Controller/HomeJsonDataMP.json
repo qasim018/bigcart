@@ -1,0 +1,448 @@
+{
+    "language" : "1",
+    "guest_status" : true,
+    "gdpr_notification_description" : null,
+    "footerMenu" : [
+        {
+            "status" : "1",
+            "information_id" : "4",
+            "title" : "About Us",
+            "sort_order" : "1"
+        },
+        {
+            "status" : "1",
+            "information_id" : "6",
+            "title" : "Delivery Information",
+            "sort_order" : "2"
+        },
+        {
+            "status" : "1",
+            "information_id" : "3",
+            "title" : "Privacy Policy",
+            "sort_order" : "3"
+        },
+        {
+            "status" : "1",
+            "information_id" : "5",
+            "title" : "Terms & Conditions",
+            "sort_order" : "4"
+        }
+    ],
+    "home_sequence" : [
+        "banner",
+        "category",
+        "popular",
+        "best",
+        "featured",
+        "latest",
+        "carousel",
+        "recently"
+    ],
+    "currencies" : {
+        "currencies" : [
+            {
+                "title" : "€ Euro",
+                "code" : "EUR"
+            },
+            {
+                "title" : "£ Pound Sterling",
+                "code" : "GBP"
+            },
+            {
+                "title" : "$ US Dollar",
+                "code" : "USD"
+            }
+        ],
+        "text_currency" : "<b>$<\/b> Currency",
+        "code" : "USD"
+    },
+    "best_product" : [
+        {
+            "quantity" : "1000",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/demo\/hp_1-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$100.00",
+            "dominant_color" : "#8193a8",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$122.00",
+            "reviews" : "text_reviews",
+            "product_id" : "47",
+            "name" : "HP LP3065"
+        },
+        {
+            "quantity" : "984",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/11-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "$219.00",
+            "tax" : "$219.00",
+            "dominant_color" : "#737171",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 219,
+            "price" : "$328.90",
+            "reviews" : "text_reviews",
+            "product_id" : "61",
+            "name" : "Black Fur Collar"
+        },
+        {
+            "quantity" : "71",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/geanta-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "$299.00",
+            "tax" : "$299.00",
+            "dominant_color" : "#a5928d",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 299,
+            "price" : "$625.90",
+            "reviews" : "text_reviews",
+            "product_id" : "238",
+            "name" : "Brown Leather Purse"
+        },
+        {
+            "quantity" : "992",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/food\/breakfast3-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$110.00",
+            "dominant_color" : "#947543",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$110.00",
+            "reviews" : "text_reviews",
+            "product_id" : "191",
+            "name" : "Fluffy Pancakes"
+        }
+    ],
+    "featured_product" : [
+        {
+            "description" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.\r\n..",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/7-187x187.jpg",
+            "quantity" : "101",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$101.00",
+            "dominant_color" : "#5f6644",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$101.00",
+            "product_id" : "57",
+            "name" : "Beige Prom Dress"
+        },
+        {
+            "description" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.\r\n..",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/furniture\/hat-187x187.jpg",
+            "quantity" : "47",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$108.90",
+            "dominant_color" : "#4d5f7b",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$108.90",
+            "product_id" : "179",
+            "name" : "Black and White Straw Hat"
+        },
+        {
+            "description" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.\r\n..",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/train-187x187.jpg",
+            "quantity" : "98",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$99.00",
+            "dominant_color" : "#769155",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$99.00",
+            "product_id" : "161",
+            "name" : "Trainig Pants"
+        },
+        {
+            "description" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.\r\n..",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/food\/salads1-187x187.jpg",
+            "quantity" : "99",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$60.00",
+            "dominant_color" : "#a8876e",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$60.00",
+            "product_id" : "220",
+            "name" : "Tricolor Salad"
+        }
+    ],
+    "languages" : {
+        "code" : "en-gb",
+        "text_language" : "Language",
+        "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/catalog\/language\/en-gb\/en-gb.png",
+        "languages" : [
+            {
+                "name" : "English",
+                "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/catalog\/language\/en-gb\/en-gb.png",
+                "code" : "en-gb"
+            },
+            {
+                "name" : "Arabic",
+                "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/catalog\/language\/ar\/ar.png",
+                "code" : "ar"
+            }
+        ]
+    },
+    "partner_approve_required" : false,
+    "categories" : [
+        {
+            "dominant_color_icon" : "#a9959c",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/ar-375x187.jpg",
+            "child_status" : false,
+            "dominant_color" : "#a9959c",
+            "path" : "179",
+            "name" : "Augmented Reality (5)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/ar-75x75.jpg"
+        },
+        {
+            "dominant_color_icon" : "#000000",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-category-icons\/clothes-375x187.jpeg",
+            "child_status" : true,
+            "dominant_color" : "#000000",
+            "path" : "170",
+            "name" : "Clothes (14)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-category-icons\/clothes-75x75.jpeg"
+        },
+        {
+            "dominant_color_icon" : "#c7c0cc",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/demo\/macbook_air_1-375x187.jpg",
+            "child_status" : true,
+            "dominant_color" : "#c8d4c4",
+            "path" : "69",
+            "name" : "Electronics (12)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/demo\/sony_vaio_4-75x75.jpg"
+        },
+        {
+            "dominant_color_icon" : "#92533b",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/6-375x187.jpg",
+            "child_status" : true,
+            "dominant_color" : "#b7abad",
+            "path" : "59",
+            "name" : "Fashion (51)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-category-icons\/fashion-75x75.png"
+        },
+        {
+            "dominant_color_icon" : "#454a2a",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/food\/salads5-375x187.jpg",
+            "child_status" : true,
+            "dominant_color" : "#000000",
+            "path" : "155",
+            "name" : "Food (42)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-category-icons\/images-75x75.jpeg"
+        },
+        {
+            "dominant_color_icon" : "#485267",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-banners\/download%20(10)-375x187.png",
+            "child_status" : false,
+            "dominant_color" : "#485267",
+            "path" : "172",
+            "name" : "Best Products (32)",
+            "icon" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-banners\/download%20(10)-75x75.png"
+        }
+    ],
+    "banners" : [
+        {
+            "dominant_color" : "#514a47",
+            "title" : "Fashion",
+            "type" : "category",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-banners\/interview-2211354_1280-375x187.jpg",
+            "link" : "59"
+        },
+        {
+            "dominant_color" : "#c98696",
+            "title" : "Accesories",
+            "type" : "category",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-banners\/accessories-375x187.png",
+            "link" : "105"
+        },
+        {
+            "dominant_color" : "#787e9d",
+            "title" : "Offers",
+            "type" : "category",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-banners\/download%20(4)-375x187.png",
+            "link" : "172"
+        },
+        {
+            "dominant_color" : "#949bbd",
+            "title" : "Camera",
+            "type" : "product",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/mobile-banners\/camera-375x187.png",
+            "link" : "30"
+        }
+    ],
+    "cart" : 0,
+    "carousel" : [
+        {
+            "dominant_color" : "#e3e6eb",
+            "title" : "Apple",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/demo\/apple_logo-125x125.jpg",
+            "link" : "8"
+        },
+        {
+            "dominant_color" : "#f9dedf",
+            "title" : "Canon",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/demo\/canon_logo-125x125.jpg",
+            "link" : "9"
+        },
+        {
+            "dominant_color" : "#f2f2f2",
+            "title" : "Sony",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/demo\/manufacturer\/sony-125x125.png",
+            "link" : "10"
+        },
+        {
+            "dominant_color" : "#f7e4e4",
+            "title" : "Awesome Brand",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/demo\/manufacturer\/cocacola-125x125.png",
+            "link" : "12"
+        },
+        {
+            "dominant_color" : "#e5f2fa",
+            "title" : "Palm",
+            "image" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/demo\/manufacturer\/dell-125x125.png",
+            "link" : "6"
+        }
+    ],
+    "partner" : 0,
+    "latest_product" : [
+        {
+            "quantity" : "1000",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/AR%20Product\/Dinning-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$275.00",
+            "dominant_color" : "#e1c6b6",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$275.00",
+            "reviews" : "text_reviews",
+            "product_id" : "685",
+            "name" : "Dinning Table"
+        },
+        {
+            "quantity" : "1000",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/AR%20Product\/Lamp-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$330.00",
+            "dominant_color" : "#c6c5c8",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$330.00",
+            "reviews" : "text_reviews",
+            "product_id" : "681",
+            "name" : "Blue Lamp"
+        },
+        {
+            "quantity" : "999",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/AR%20Product\/Eggchair-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$110.00",
+            "dominant_color" : "#b3928c",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$110.00",
+            "reviews" : "text_reviews",
+            "product_id" : "679",
+            "name" : "Chair Egg "
+        },
+        {
+            "quantity" : "999",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/catalog\/AR%20Product\/wooden-375x375.png",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$220.00",
+            "dominant_color" : "#cbc4be",
+            "hasOption" : false,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$220.00",
+            "reviews" : "text_reviews",
+            "product_id" : "678",
+            "name" : "Dinning chair"
+        }
+    ],
+    "popular_product" : [
+        {
+            "quantity" : "101",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/7-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "",
+            "tax" : "$101.00",
+            "dominant_color" : "#5f6644",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$101.00",
+            "reviews" : "text_reviews",
+            "product_id" : "57",
+            "name" : "Beige Prom Dress"
+        },
+        {
+            "quantity" : "88",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/yellow-375x375.jpg",
+            "rating" : 5,
+            "formatted_special" : "",
+            "tax" : "$72.00",
+            "dominant_color" : "#cdc9c8",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 0,
+            "price" : "$72.00",
+            "reviews" : "text_reviews",
+            "product_id" : "74",
+            "name" : "Beige Ruffle Dress"
+        },
+        {
+            "quantity" : "984",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/11-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "$219.00",
+            "tax" : "$219.00",
+            "dominant_color" : "#737171",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 219,
+            "price" : "$328.90",
+            "reviews" : "text_reviews",
+            "product_id" : "61",
+            "name" : "Black Fur Collar"
+        },
+        {
+            "quantity" : "91",
+            "thumb" : "https:\/\/oc.webkul.com\/mobikul\/marketplace\/image\/cache\/data\/inel-375x375.jpg",
+            "rating" : 0,
+            "formatted_special" : "$990.00",
+            "tax" : "$990.00",
+            "dominant_color" : "#9fb1b7",
+            "hasOption" : true,
+            "wishlist_status" : false,
+            "special" : 990,
+            "price" : "$1,639.00",
+            "reviews" : "text_reviews",
+            "product_id" : "237",
+            "name" : "Butterfly Ring"
+        }
+    ],
+    "gdpr_status" : 0,
+    "error" : 0,
+    "gdpr_notification_status" : 0
+}
